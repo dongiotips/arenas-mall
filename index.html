@@ -539,8 +539,8 @@
           <div class="plan destacado">
             <span class="plan-badge">La inteligente · Mejor opción</span>
             <p class="plan-nombre">Plan Anual</p>
-            <p class="precio">$49.99 <small>/ año</small></p>
-            <p>Un solo pago al año y te olvidas. <b>Ahorras $69.89</b> frente a pagar mes a mes ($119.88 al año), y la anualidad <b>se cobra cada diciembre</b>: el mes en que la gente cobra su aguinaldo y está contenta. Si entras a mitad de año, pagas solo la parte proporcional hasta diciembre.</p>
+            <p class="precio">$59.99 <small>/ año</small></p>
+            <p>Un solo pago al año y te olvidas. <b>La anual es la inteligente: pagas $59.99 en vez de $119.88 — te ahorras $59.89, un 50%</b>, y la anualidad <b>se cobra cada diciembre</b>: el mes en que la gente cobra su aguinaldo y está contenta. Si entras a mitad de año, pagas solo la parte proporcional hasta diciembre.</p>
           </div>
           <div class="plan">
             <p class="plan-nombre">Plan Mensual · Flexible</p>
@@ -564,7 +564,7 @@
             <div class="campo">
               <label for="club-plan">Plan elegido</label>
               <select id="club-plan" name="plan">
-                <option value="anual" selected>Anual — $49.99 al año (cobro cada diciembre)</option>
+                <option value="anual" selected>Anual — $59.99 al año (cobro cada diciembre)</option>
                 <option value="mensual">Mensual — $9.99 al mes</option>
               </select>
             </div>
@@ -824,7 +824,7 @@
           }
           aviso.style.display = 'none';
           var planTxt = plan.value === 'anual'
-            ? 'ANUAL — $49.99 al año (cobro cada diciembre; si entro a mitad de año, pago la parte proporcional hasta diciembre)'
+            ? 'ANUAL — $59.99 al año (cobro cada diciembre; si entro a mitad de año, pago la parte proporcional hasta diciembre)'
             : 'MENSUAL — $9.99 al mes';
           var pagoTxt = pago ? pago.value : 'Tarjeta de crédito / débito';
           var lineas = [
