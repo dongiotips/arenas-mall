@@ -4,6 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Arenas Mall" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="icon" href="data:," />
     <title>Arenas Mall — by Don Gio · Tu centro comercial en línea · Your Online Mall</title>
     <meta name="description" content="Arenas Mall, by Don Gio — Tu centro comercial en línea · Your Online Mall. Cinco tiendas por encargo desde Estados Unidos: repuestos, tecnología, belleza profesional, lentes y zapatos. Sin inventario: pides, compramos, enviamos y pagas al recibir — con tarjeta, efectivo o cripto: Bitcoin y stablecoins USDT / USDC." />
@@ -1075,5 +1082,8 @@
         });
       })();
     </script>
-  </body>
+  <script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); }); }
+</script>
+</body>
 </html>
