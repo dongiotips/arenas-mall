@@ -552,7 +552,21 @@
             </div>
           </div>
           <div class="form-acciones">
-            <button type="submit" class="btn btn-acento">Armar mi pedido</button>
+            <div class="condiciones-gate" style="border:2px solid #b45309;background:#FFFBEB;color:#451a03;border-radius:12px;padding:1rem;margin:1.2rem 0;text-align:left">
+<p style="margin:0 0 .5rem;font-weight:800;font-size:1.05rem">⚠️ CONDICIONES DE ARENAS MALL — LÉELAS ANTES DE COMPRAR</p>
+<div style="max-height:230px;overflow-y:auto;background:#ffffff;color:#1f2937;border:1px solid #d6d3d1;border-radius:8px;padding:.8rem .9rem;font-size:.92rem;line-height:1.5">
+<p style="margin:0 0 .6rem"><b>1. Arenas Mall es solo el facilitador.</b> Te damos la información y hacemos la conexión entre tú, las tiendas en línea de Estados Unidos, el warehouse y la agencia de envíos. No somos dueños de las tiendas ni de los warehouses; no compramos, no vendemos ni transportamos tu mercancía.</p>
+<p style="margin:0 0 .6rem"><b>2. Tú compras tú mismo.</b> Tú eliges el producto y lo compras directamente en la tienda en línea de tu preferencia, pagando con el medio que esa tienda acepte. Tu compra llega al warehouse en Miami donde estés registrado.</p>
+<p style="margin:0 0 .6rem"><b>3. El warehouse organiza tu envío</b> con la información que tú le diste (tu registro/casillero y tu dirección de destino) y la agencia lo envía a tu casa en tu país.</p>
+<p style="margin:0 0 .6rem"><b>4. Tiempos — estimados, nunca fechas exactas ni promesas.</b> Por barco: si Venezuela fuera un país normal, la mercancía se entregaría en unos 12 días; como el país no está funcionando normal, tarda alrededor de un mes en llegar y entregarse, y hay excepciones en que puede tardar hasta dos meses, por aduanas, barcos y guardias nacionales. Por avión: los despachos aéreos salen los viernes y tardan unos 7 días en llegar a tu casa; puede ser un poco antes, pero cuenta con 7 días — es lo normal y no suele pasarse de ahí. Ten paciencia y no te desesperes: lo importante es que tu mercancía llega, y a un mejor precio.</p>
+<p style="margin:0 0 .6rem"><b>5. Entregas en Venezuela solo a 7 ciudades:</b> Caracas, Maracay, Valencia, Barquisimeto, Acarigua, Guanare y Barinas — ninguna otra. Cada ciudad tiene su tarifa; confírmala con la agencia.</p>
+<p style="margin:0 0 .6rem"><b>6. El pago del envío</b> depende de la política de cada warehouse: pagas al despachar o al recibir. Esas políticas pueden cambiar; confírmalo con la agencia cuando hables con ella.</p>
+<p style="margin:0 0 .6rem"><b>7. Arenas Mall NO se hace responsable</b> por mercancía perdida, robada, retenida o dañada durante el envío o en aduana — por ejemplo, si un barco se hunde o una autoridad retiene tu paquete al llegar a tu país. Esos riesgos son de la tienda, del warehouse y de la agencia de envíos que tú eliges.</p>
+<p style="margin:0"><b>8. Al darle «Acepto», confirmas que leíste y entendiste estas condiciones.</b></p>
+</div>
+<label style="display:flex;gap:.6rem;align-items:flex-start;margin-top:.8rem;font-weight:700;cursor:pointer;color:#451a03"><input type="checkbox" id="acepto-condiciones" style="width:1.25rem;height:1.25rem;margin-top:.15rem;flex:none"> He leído y acepto las condiciones de Arenas Mall.</label>
+</div>
+<button type="submit" class="btn btn-acento">Armar mi pedido</button>
             <span class="error" id="form-error">Falta un dato: elige el tipo de artículo que buscas.</span>
           </div>
         </form>
@@ -592,7 +606,7 @@
         </details>
         <details>
           <summary>¿Cuánto tardan en llegar a Venezuela? (Colombia, muy pronto; Perú, artículos pequeños)</summary>
-          <p>Depende de la ruta. Por barco: en regla general alrededor de un mes, pero es un estimado, no una fecha exacta — puede tardar un mes y una semana, mes y medio y hasta dos meses, porque en Venezuela hay retrasos por las aduanas, los barcos y los guardias nacionales; hay que tener paciencia, lo importante es que la mercancía llegue. Por avión es mucho más rápido: alrededor de una semana, y a más tardar hasta dos semanas. La mercancía te llega a tu casa o a un casillero local que tú des como dirección. En Venezuela las entregas son solo a estas 7 ciudades: <b>Caracas, Maracay, Valencia, Barquisimeto, Acarigua, Guanare y Barinas</b> — cada ciudad tiene su tarifa. En tu guía de compra te decimos el tiempo estimado de la opción que elijas antes de que hagas tu compra.</p>
+          <p>Depende de la ruta, y son estimados, no fechas exactas ni promesas. Por barco: si Venezuela fuera un país normal, la mercancía se entregaría en unos 12 días; como el país no está funcionando normal, el barco sale y la mercancía tarda alrededor de un mes en llegar y entregarse, y hay excepciones — no siempre — en que puede tardar hasta dos meses, por aduanas, barcos y guardias nacionales. Por avión: los despachos aéreos salen los viernes y tardan unos 7 días en llegar a tu casa; puede ser un poco antes, pero cuenta con 7 días — es lo normal y no suele pasarse de ahí. Ten paciencia: si un día pasa, no te desesperes; lo importante es que tu mercancía llega, a tu casa o a un casillero local que tú des como dirección, y a un mejor precio. En Venezuela las entregas son solo a estas 7 ciudades: <b>Caracas, Maracay, Valencia, Barquisimeto, Acarigua, Guanare y Barinas</b> — cada ciudad tiene su tarifa. Confirma siempre los tiempos con la agencia de envíos antes de que hagas tu compra.</p>
         </details>
         <details>
           <summary>¿Cuándo pago mi pedido?</summary>
@@ -695,5 +709,8 @@
         });
       })();
     </script>
-  </body>
+  <script>
+document.addEventListener('DOMContentLoaded',function(){var c=document.getElementById('acepto-condiciones');if(!c)return;var f=c.closest('form');if(!f)return;var b=f.querySelector('button[type="submit"]');if(!b)return;b.disabled=true;b.style.opacity='.45';c.addEventListener('change',function(){b.disabled=!c.checked;b.style.opacity=c.checked?'':'0.45';});});
+</script>
+</body>
 </html>
