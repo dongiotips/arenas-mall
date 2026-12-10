@@ -315,6 +315,11 @@
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
       }
+    
+      .aviso-riesgo { background: #c1121f; border-top: 5px solid #ffd500; border-bottom: 5px solid #ffd500; padding: 1.5rem 1.2rem; text-align: center; }
+      .aviso-riesgo .aviso-titulo { font-size: 1.55rem; font-weight: 800; text-transform: uppercase; letter-spacing: .02em; color: #ffd500; margin: 0 0 .55rem; }
+      .aviso-riesgo p { margin: 0 auto; max-width: 64rem; font-size: 1.06rem; line-height: 1.55; color: #ffffff; }
+      .aviso-riesgo p b { color: #ffd500; }
     </style>
   </head>
   <body>
@@ -328,7 +333,7 @@
           <h1>Repuestos de <span class="rojo">EE. UU.</span> para Venezuela — todas las marcas</h1>
           <p class="lead">Especialistas en Toyota — el Macho, el Machito y la Hembrita — y repuestos para <b style="color:var(--on-dark)">todas las marcas que se venden en Estados Unidos: Ford, Chevrolet, Dodge, Chrysler, Jeep, Ram, GMC</b> y las demás. Los repuestos se compran en línea en Estados Unidos y se envían a Venezuela: por barco si es grande o pesado, por avión si es pequeño o urgente — nuevos o usados, siempre verificados.</p>
           <div class="hero-ctas">
-            <a class="btn btn-red" href="#cotizar">Pedir cotización</a>
+            <a class="btn btn-red" href="#cotizar">Pedir ayuda para comprar</a>
             <a class="btn btn-ghost" href="#modelos">Ver los modelos</a>
           </div>
           <ul class="hero-datos">
@@ -344,26 +349,31 @@
         </figure>
       </div>
     </header>
+    <section class="aviso-riesgo" role="alert">
+      <p class="aviso-titulo">⚠️ Aviso importante — léelo antes de comprar</p>
+      <p>Arenas Mall es <b>solo el facilitador</b>: hacemos la <b>conexión</b> entre tú, las tiendas, el warehouse y el envío. <b>No somos dueños de las tiendas ni de los warehouses; no compramos, no vendemos ni transportamos tu mercancía.</b> Por eso <b>NO nos hacemos responsables por mercancía perdida, robada, retenida o dañada</b> durante el envío o en aduana — por ejemplo, si un barco se hunde o una autoridad retiene tu paquete al llegar a tu país. Esos riesgos son de la tienda, del warehouse y de la agencia de envíos que tú eliges. Nuestro único trabajo es facilitarte la información y la conexión.</p>
+    </section>
+
 
     <!-- ============ CÓMO FUNCIONA ============ -->
     <div class="pasos">
       <div class="wrap">
         <ol class="pasos-grid">
           <li>
-            <h3>Pides el repuesto</h3>
-            <p>Llenas el formulario con la marca, el modelo, el año y el motor de tu carro — o nos mandas una foto de la pieza que buscas.</p>
+            <h3>Tú lo compras en línea</h3>
+            <p>Compras tu repuesto en la tienda en línea de tu marca o donde lo vendan en Estados Unidos. ¿Necesitas ayuda para encontrarlo? Te guiamos.</p>
           </li>
           <li>
-            <h3>Lo buscamos en EE. UU.</h3>
-            <p>Lo localizamos nuevo o usado. Si es usado, te mandamos fotos reales de la pieza antes de que pagues.</p>
+            <h3>Llega al warehouse</h3>
+            <p>Tu compra llega al almacén (warehouse) en Miami, con los datos que tú mismo le diste al warehouse.</p>
           </li>
           <li>
-            <h3>Recibes tu cotización</h3>
-            <p>Precio del repuesto y del envío, sin compromiso. Tú decides si va por barco o por avión.</p>
+            <h3>El warehouse te lo envía</h3>
+            <p>El warehouse organiza tu envío a tu dirección en Venezuela — por barco si es grande o pesado, por avión si es pequeño o urgente — y te manda las fotos del envío y el recibo de la agencia.</p>
           </li>
           <li>
-            <h3>Viaja a Venezuela</h3>
-            <p>Marítimo para lo grande y pesado; aéreo para lo pequeño y urgente. Te mandamos las fotos del envío y el recibo del despacho — y pagas el envío al despachar o allá, al recibir tu mercancía, según la política del warehouse.</p>
+            <h3>Pagas el envío: dos opciones</h3>
+            <p>Pagas el envío al despachar o allá, al recibir tu mercancía — según la política del warehouse, que puede cambiar: confírmala con ellos cuando hables.</p>
           </li>
         </ol>
       </div>
@@ -373,7 +383,7 @@
     <section id="modelos">
       <div class="wrap">
         <h2>Especialistas en los Toyota <span class="rojo">de Venezuela</span></h2>
-        <p class="sub">Los rústicos de toda la vida son nuestro fuerte: los que en Venezuela llaman Macho, Machito y Hembrita, más el FJ Cruiser y la Sienna. Y si tu Toyota es otro, también te lo conseguimos.</p>
+        <p class="sub">Los rústicos de toda la vida son nuestro fuerte: los que en Venezuela llaman Macho, Machito y Hembrita, más el FJ Cruiser y la Sienna. Y si tu Toyota es otro, también te guiamos para comprarlo.</p>
         <div class="modelos-grid">
 
           <article class="modelo">
@@ -430,7 +440,7 @@
             <div class="cuerpo">
               <span class="serie" style="color:#ff5b74">Toda la línea Toyota</span>
               <h3>¿Otro Toyota?</h3>
-              <p>También conseguimos para Corolla, Camry, Hilux, Tacoma, 4Runner, Tundra, Fortuner, Land Cruiser 100/200/300, Prado y Yaris. Si es Toyota y se consigue en Estados Unidos, te lo traemos.</p>
+              <p>También te guiamos para Corolla, Camry, Hilux, Tacoma, 4Runner, Tundra, Fortuner, Land Cruiser 100/200/300, Prado y Yaris. Si es Toyota y se vende en Estados Unidos, te guiamos para comprarlo.</p>
               <div class="motores"><span class="chip">Corolla</span><span class="chip">Hilux</span><span class="chip">Tacoma</span><span class="chip">4Runner</span><span class="chip">Fortuner</span><span class="chip">Prado</span></div>
             </div>
           </article>
@@ -442,8 +452,8 @@
     <!-- ============ OTRAS MARCAS ============ -->
     <section class="marcas-sec" id="marcas">
       <div class="wrap">
-        <h2>También conseguimos: <span class="rojo">todas las marcas de EE. UU.</span></h2>
-        <p class="sub">Toyota es nuestra especialidad y nuestro fuerte — pero si tu carro es de otra marca, también te conseguimos el repuesto. Trabajamos con todas las marcas que se venden en Estados Unidos, en cualquier concesionario importante del país, empezando por las americanas:</p>
+        <h2>También te guiamos: <span class="rojo">todas las marcas de EE. UU.</span></h2>
+        <p class="sub">Toyota es nuestra especialidad y nuestro fuerte — pero si tu carro es de otra marca, también te guiamos para comprar el repuesto. Trabajamos con todas las marcas que se venden en Estados Unidos, en cualquier concesionario importante del país, empezando por las americanas:</p>
         <div class="marcas-grid">
           <div class="marca-grupo destacada">
             <h3>Marcas americanas</h3>
@@ -499,7 +509,7 @@
     <!-- ============ QUÉ CONSEGUIMOS ============ -->
     <section class="cats" style="padding-top:3.6rem;padding-bottom:3.6rem">
       <div class="wrap">
-        <h2>¿Qué repuestos <span class="rojo">conseguimos?</span></h2>
+        <h2>¿Qué repuestos <span class="rojo">puedes comprar?</span></h2>
         <p class="sub">De todo el carro, de punta a punta — para tu Toyota y para cualquier otra marca que se venda en Estados Unidos. Estas son las categorías que más nos piden:</p>
         <div class="cats-grid">
           <div class="cat">
@@ -564,7 +574,7 @@
               </div>
               <div class="opcion">
                 <h3>Usado verificado <span class="tag tag-usado">Revisado y con fotos</span></h3>
-                <p>De desarmes y patios de EE. UU. Lo inspeccionamos y te mandamos fotos reales de la pieza antes de que pagues: sin sorpresas.</p>
+                <p>De desarmes y patios de EE. UU. Tú compras la pieza en línea y la mandas al warehouse; pide a la tienda las fotos reales de la pieza antes de pagar: sin sorpresas.</p>
               </div>
             </div>
           </div>
@@ -577,7 +587,7 @@
     <section>
       <div class="wrap">
         <h2>Envíos: <span class="rojo">barco o avión</span></h2>
-        <p class="sub">Compramos en Estados Unidos y despachamos según el tamaño de la pieza: lo grande va por barco a Venezuela, y lo pequeño puede viajar por avión a Venezuela — y muy pronto también a Colombia. La ruta depende del tamaño y de tu apuro:</p>
+        <p class="sub">Tú compras en Estados Unidos y tu compra llega a nuestro warehouse en Miami; el warehouse te la manda según el tamaño de la pieza: lo grande va por barco a Venezuela, y lo pequeño puede viajar por avión a Venezuela — y muy pronto también a Colombia. La ruta depende del tamaño y de tu apuro:</p>
         <div class="envios-grid">
           <div class="envio">
             <h3>
@@ -603,7 +613,7 @@
               <li>Sensores, módulos y computadoras</li>
               <li>Kits de empacaduras y de tiempo</li>
               <li>Frenos y piezas de mantenimiento</li>
-              <li>Llega en días, no en semanas</li>
+              <li>Llega en alrededor de una semana (a más tardar, dos semanas)</li>
               <li><b>Destinos: Venezuela · Colombia muy pronto</b> (solo piezas pequeñas)</li>
             </ul>
           </div>
@@ -623,18 +633,18 @@
         <div class="claus-grid">
           <div class="claus destacada">
             <h3>Pagas el envío al despachar o al recibir</h3>
-            <p>Yo hago el envío y te lo pruebo con hechos:</p>
+            <p>El warehouse hace el envío y te lo prueba con hechos:</p>
             <ul>
-              <li>Te mando las <b>fotos del envío</b>, con tu mercancía despachada.</li>
-              <li>Te mando el <b>recibo del envío</b> de la agencia.</li>
+              <li>Te mandan las <b>fotos del envío</b>, con tu mercancía despachada.</li>
+              <li>Te mandan el <b>recibo del envío</b> de la agencia.</li>
               <li>Tú <b>pagas el envío al despachar o allá, en Venezuela, al recibir</b> tu mercancía — según la política del warehouse, que puede cambiar: confírmala con ellos cuando hables.</li>
             </ul>
             <p>Así de simple: primero ves que tu repuesto salió, y pagas cuando lo tienes en la mano.</p>
           </div>
           <div class="claus">
-            <h3>Mi responsabilidad llega hasta el envío</h3>
-            <p>Mi trabajo es <b>comprar tu repuesto y enviarlo</b>. Una vez despachado, lo que pase con la mercancía en el camino — el barco, la agencia de envíos y todo el transcurso del viaje — es responsabilidad de la agencia encargada del transporte, no mía: yo no puedo responder por el trayecto ni dar una garantía del 100% sobre él.</p>
-            <p class="compromiso">Ahora bien, si algo pasara, <b>no te dejo solo</b>. Al dueño de la agencia de envíos lo conozco y es amigo mío: yo intervengo y colaboro contigo para conseguir cualquier compensación o beneficio por lo que gastaste. No es mi obligación — es mi compromiso como buen vendedor, y estaré atento a ayudarte.</p>
+            <h3>Arenas Mall no asume el transporte</h3>
+            <p>Nuestro trabajo es <b>facilitarte la información y la conexión</b>. Una vez despachado, lo que pase con la mercancía en el camino — el barco, la agencia de envíos y todo el transcurso del viaje — es responsabilidad de la agencia encargada del transporte, no nuestra: no podemos responder por el trayecto ni dar una garantía del 100% sobre él.</p>
+            <p class="compromiso">Si algo pasara, el reclamo se hace <b>directamente con la agencia de envío</b>, que es la responsable del transporte; Arenas Mall no interviene en reclamos porque no es parte del envío.</p>
           </div>
         </div>
       </div>
@@ -643,8 +653,8 @@
     <!-- ============ COTIZACIÓN ============ -->
     <section class="cotiza" id="cotizar">
       <div class="wrap">
-        <h2>Pide tu <span class="rojo">cotización</span></h2>
-        <p class="sub">Llena estos datos y la página te arma el pedido completo, listo para copiar y enviárnoslo por correo. Elige la marca de tu carro — Toyota es nuestra especialidad, y conseguimos para todas las marcas que se venden en Estados Unidos. Mientras más datos des — año, motor, foto de la pieza — más exacta sale la cotización.</p>
+        <h2>Pide tu <span class="rojo">guía de compra</span></h2>
+        <p class="sub">Llena estos datos y la página te arma el mensaje completo, listo para copiar y enviárnoslo por correo. Elige la marca de tu carro — Toyota es nuestra especialidad, y trabajamos con todas las marcas que se venden en Estados Unidos. Mientras más datos des — año, motor, foto de la pieza — más exacta sale la guía.</p>
         <form id="form-cotiza" novalidate>
           <div class="form-grid">
             <div class="campo">
@@ -653,7 +663,7 @@
             </div>
             <div class="campo">
               <label for="f-contacto">Tu WhatsApp o correo</label>
-              <input id="f-contacto" name="contacto" type="text" autocomplete="tel" placeholder="Para responderte la cotización" />
+              <input id="f-contacto" name="contacto" type="text" autocomplete="tel" placeholder="Para responderte" />
             </div>
             <div class="campo">
               <label for="f-marca">Marca de tu carro <span class="req">*</span></label>
@@ -694,7 +704,7 @@
                 <option>Genesis</option>
                 <option>Otra marca</option>
               </select>
-              <span class="ayuda">Toyota es nuestra especialidad — y conseguimos para todas las marcas que se venden en EE. UU.</span>
+              <span class="ayuda">Toyota es nuestra especialidad — y trabajamos con todas las marcas que se venden en EE. UU.</span>
             </div>
             <div class="campo">
               <label for="f-modelo">Modelo de tu carro <span class="req">*</span></label>
@@ -816,15 +826,15 @@
         <p class="sub">Lo que todo el mundo pregunta antes de pedir:</p>
         <details>
           <summary>¿Trabajan solo con Toyota o también con otras marcas?</summary>
-          <p>Toyota es nuestra especialidad: conocemos a fondo los modelos de Venezuela — Macho, Machito, Hembrita, FJ Cruiser, Sienna y el resto de la línea — y sabemos qué pieza le cae a cada motor y cada año. Pero también conseguimos repuestos para todas las marcas que se venden en Estados Unidos: las americanas (Ford, Chevrolet, GMC, Jeep, Dodge, Ram, Cadillac, Lincoln, Tesla) y las demás de concesionarios importantes (Honda, Nissan, Hyundai, Kia, Mazda, Mitsubishi, Subaru, Volkswagen, BMW, Mercedes-Benz y más), nuevos o usados verificados, con el mismo sistema de envío.</p>
+          <p>Toyota es nuestra especialidad: conocemos a fondo los modelos de Venezuela — Macho, Machito, Hembrita, FJ Cruiser, Sienna y el resto de la línea — y sabemos qué pieza le cae a cada motor y cada año. Pero también te guiamos con los repuestos para todas las marcas que se venden en Estados Unidos: las americanas (Ford, Chevrolet, GMC, Jeep, Dodge, Ram, Cadillac, Lincoln, Tesla) y las demás de concesionarios importantes (Honda, Nissan, Hyundai, Kia, Mazda, Mitsubishi, Subaru, Volkswagen, BMW, Mercedes-Benz y más), nuevos o usados verificados, con el mismo sistema de envío.</p>
         </details>
         <details>
           <summary>¿El repuesto usado viene garantizado de alguna forma?</summary>
-          <p>Lo verificamos en Estados Unidos antes de comprarlo y te mandamos fotos reales de la pieza para que la apruebes antes de pagar. Si en las fotos no se ve bien, no se compra.</p>
+          <p>Si la pieza es usada, pídele al vendedor fotos reales y revísalas bien antes de pagar. Si en las fotos no se ve bien, no la compres.</p>
         </details>
         <details>
           <summary>¿Cuánto tarda en llegar a Venezuela?</summary>
-          <p>Depende de la ruta: el envío aéreo tarda días y el marítimo, semanas. En tu cotización te decimos el tiempo estimado de la opción que elijas antes de que confirmes el pedido.</p>
+          <p>Depende de la ruta. Por barco: en regla general alrededor de un mes, pero es un estimado, no una fecha exacta — puede tardar un mes y una semana, mes y medio y hasta dos meses, porque en Venezuela hay retrasos por las aduanas, los barcos y los guardias nacionales; hay que tener paciencia, lo importante es que la mercancía llegue. Por avión es mucho más rápido: alrededor de una semana, y a más tardar hasta dos semanas. La mercancía te llega a tu casa o a un casillero local que tú des como dirección. En tu guía de compra te decimos el tiempo estimado de la opción que elijas antes de que hagas tu compra.</p>
         </details>
         <details>
           <summary>No sé el número de parte. ¿Igual me lo consiguen?</summary>
@@ -832,7 +842,7 @@
         </details>
         <details>
           <summary>¿Cuándo pago mi pedido?</summary>
-          <p>Pagas el envío al despachar o allá, en Venezuela, al recibir tu mercancía, según la política del warehouse. Cuando despachamos, te mandamos las fotos del envío y el recibo de la agencia, para que veas que tu repuesto ya salió antes de pagar.</p>
+          <p>Pagas el envío al despachar o allá, en Venezuela, al recibir tu mercancía, según la política del warehouse. Cuando el warehouse despacha, te manda las fotos del envío y el recibo de la agencia como prueba de que ya salió.</p>
         </details>
         <details>
           <summary>¿Qué pasa si algo le sucede a la mercancía en el camino?</summary>
@@ -844,7 +854,7 @@
         </details>
         <details>
           <summary>¿Consiguen motores completos o cajas completas?</summary>
-          <p>No. Motores completos y cajas completas no los traemos: un motor o una caja usada solo puede viajar como carga marítima formal, con trámites especiales de aduana, y ese no es el servicio que ofrecemos. Lo que sí conseguimos es todo el repuesto para repararlo: cabezotes, pistones, kits de empacaduras, bombas, sincronizadores, croches, cardanes y más.</p>
+          <p>No. Motores completos y cajas completas no van por esta vía: un motor o una caja usada solo puede viajar como carga marítima formal, con trámites especiales de aduana, y ese no es el servicio que ofrecemos. Lo que sí puedes comprar es todo el repuesto para repararlo: cabezotes, pistones, kits de empacaduras, bombas, sincronizadores, croches, cardanes y más.</p>
         </details>
       </div>
     </section>
@@ -854,7 +864,7 @@
         <div class="marca"><span class="gt">Don Gio</span> Repuestos</div>
         <p class="ruta">Estados Unidos → Venezuela · Marítimo y aéreo</p>
         <p>Repuestos nuevos y usados, conseguidos en Estados Unidos y enviados a Venezuela. Especialistas en Toyota — Macho, Machito, Hembrita, FJ Cruiser, Sienna y toda la línea — y repuestos para todas las marcas que se venden en EE. UU.: Ford, Chevrolet, GMC, Jeep, Dodge, Ram, Honda, Nissan, BMW, Mercedes-Benz y más.</p>
-        <p>Arma tu pedido en el formulario de arriba y envíanoslo por correo a arenasmallusa@gmail.com para cotizarte sin compromiso.</p><p>¿Preguntas sobre tu envío? Comunícate directo con la agencia: Venezuela — Ocean Air Cargo Express, tel. (305) 513-8742 · Perú (Lima) — First Class Courier, WhatsApp (786) 469-1740. ¿Preguntas, comentarios, quejas, sugerencias o agradecimientos para nosotros? Solo por nuestro correo oficial: arenasmallusa@gmail.com</p></p>
+        <p>Arma tu mensaje en el formulario de arriba y envíanoslo por correo a arenasmallusa@gmail.com para guiarte sin compromiso.</p><p>¿Preguntas sobre tu envío? Comunícate directo con la agencia: Venezuela — Ocean Air Cargo Express, tel. (305) 513-8742 · Perú (Lima) — First Class Courier, WhatsApp (786) 469-1740. ¿Preguntas, comentarios, quejas, sugerencias o agradecimientos para nosotros? Solo por nuestro correo oficial: arenasmallusa@gmail.com</p></p>
         <p style="font-size:.85rem;opacity:.75">Don Gio Repuestos es un negocio independiente de repuestos. No está afiliado, patrocinado ni respaldado por Toyota Motor Corporation, Ford, General Motors, Stellantis ni ningún otro fabricante. TOYOTA, LAND CRUISER, FJ CRUISER, SIENNA, FORD, CHEVROLET, DODGE, CHRYSLER, JEEP y los demás nombres de marcas y modelos son marcas de sus respectivos propietarios y se usan aquí solo para identificar los vehículos con los que los repuestos son compatibles.</p>
       </div>
     </footer>
@@ -888,7 +898,7 @@
             return;
           }
           error.style.display = 'none';
-          var lineas = ['PEDIDO DE REPUESTO — GIO TOYOTA', '--------------------------------'];
+          var lineas = ['AYUDA PARA COMPRAR REPUESTO — GIO TOYOTA', '--------------------------------'];
           if (valor('nombre')) lineas.push('Nombre: ' + valor('nombre'));
           if (valor('contacto')) lineas.push('Contacto: ' + valor('contacto'));
           lineas.push('Carro: ' + marca + ' ' + modelo + (valor('anio') ? ' (' + valor('anio') + ')' : ''));
