@@ -143,6 +143,16 @@
         background: var(--bg);
       }
       .sin-inventario b { color: var(--ink); }
+      .acceso-nota {
+        border: 2px solid var(--acento); border-radius: var(--radius);
+        background: var(--surface); box-shadow: var(--shadow);
+        padding: 1.15rem 1.35rem; margin: 0 0 1.6rem;
+        display: flex; flex-wrap: wrap; gap: .8rem 1.4rem;
+        align-items: center; justify-content: space-between;
+      }
+      .acceso-nota p { margin: 0; color: var(--ink-soft); max-width: 66ch; font-size: 1.02rem; }
+      .acceso-nota p b { color: var(--ink); }
+      .acceso-nota .btn { flex: none; }
 
       /* ---------- AVISO DE RESPONSABILIDAD — ROJO Y AMARILLO DE ADVERTENCIA ---------- */
       .aviso-resp {
@@ -231,6 +241,10 @@
       .tienda .tienda-destinos { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .45rem; }
       .chip { background: var(--surface-2); border-radius: 6px; padding: .18rem .6rem; font-size: .85rem; font-weight: 600; }
       .tienda .btn { margin-top: 1rem; align-self: flex-start; }
+      .tienda .membresia-nota { margin: .65rem 0 0; font-size: .9rem; color: var(--ink-soft); flex: none; }
+      .tienda .membresia-nota a { color: var(--acento-dark); font-weight: 700; text-decoration: none; }
+      .tienda .membresia-nota a:hover { text-decoration: underline; }
+      @media (prefers-color-scheme: dark) { .tienda .membresia-nota a { color: var(--acento); } }
       .btn-oscuro { background: var(--dark); color: var(--on-dark); }
       .btn-oscuro:hover { background: var(--dark-2); }
       @media (prefers-color-scheme: dark) { .btn-oscuro { background: var(--surface-2); color: var(--ink); } .btn-oscuro:hover { background: var(--line); } }
@@ -826,6 +840,10 @@
             <p><b>Al despachar o al recibir</b>, según la política de tu warehouse: unos cobran el envío al momento del despacho y otros te dejan pagar allá, cuando llega tu mercancía — con <b>tarjeta de crédito o débito, PayPal, Zelle, transferencia, efectivo o cripto: Bitcoin y stablecoins</b>. Ojo: esas políticas pueden cambiar, así que confírmalo con el warehouse cuando hables con ellos.</p>
           </li>
         </ol>
+        <div class="acceso-nota">
+          <p><b>Puedes ver todo.</b> Recorre las tiendas, el directorio y los precios con total libertad, sin ser miembro. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club</b> — $59.99 al año o $9.99 al mes.</p>
+          <a class="btn btn-acento" href="#club">Hazte miembro del Club</a>
+        </div>
         <p class="sin-inventario"><b>Queda claro:</b> Arenas Mall no le compra nada a nadie. Somos la plataforma que te apoya para que tú compres en Estados Unidos y recibas tu mercancía en Venezuela. Tú compras en la tienda, el warehouse la recibe en Miami y te la envía a tu casa.</p>
       </div>
     </section>
@@ -835,6 +853,11 @@
       <div class="wrap">
         <h2>Las tiendas, <span class="acento">por niveles</span></h2>
         <p class="sub">Como un centro comercial de verdad, cada tienda tiene su nivel — y conserva su nombre Don Gio: <b>Nivel 1 Ropa, Nivel 2 Repuestos, Nivel 3 Zapatos, Nivel 4 Lentes, Nivel 5 Tecnología, Nivel 6 Belleza profesional y Nivel 7 Salud</b>. Una misma casa y las mismas reglas claras: tú compras en línea en Estados Unidos, tu compra llega al warehouse en Miami y el warehouse te la envía a tu casa. Entra a la tienda que necesitas para ver qué puedes comprar tú mismo.</p>
+
+        <div class="acceso-nota">
+          <p><b>Puedes ver todo.</b> Entra a cada tienda y mira con total libertad. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club</b> — $59.99 al año o $9.99 al mes.</p>
+          <a class="btn btn-acento" href="#club">Hazte miembro del Club</a>
+        </div>
 
         <div class="tiendas-grid">
 
@@ -850,6 +873,7 @@
                 <span class="chip">Venezuela · solo 7 ciudades</span><span class="chip">Colombia · muy pronto</span>
               </div>
               <a class="btn btn-oscuro" href="../don-gio-ropa/">Entrar a la tienda</a>
+              <p class="membresia-nota">Ver es libre. Para comprar necesitas tu membresía activa del Club — <a href="#club">hazte miembro</a>.</p>
             </div>
           </article>
 
@@ -865,6 +889,7 @@
                 <span class="chip">Venezuela · solo 7 ciudades</span><span class="chip">Colombia · muy pronto</span>
               </div>
               <a class="btn btn-oscuro" href="../gio-toyota/">Entrar a la tienda</a>
+              <p class="membresia-nota">Ver es libre. Para comprar necesitas tu membresía activa del Club — <a href="#club">hazte miembro</a>.</p>
             </div>
           </article>
 
@@ -880,6 +905,7 @@
                 <span class="chip">Venezuela · solo 7 ciudades</span><span class="chip">Colombia · muy pronto</span>
               </div>
               <a class="btn btn-oscuro" href="../don-gio-shoes-usa/">Entrar a la tienda</a>
+              <p class="membresia-nota">Ver es libre. Para comprar necesitas tu membresía activa del Club — <a href="#club">hazte miembro</a>.</p>
             </div>
           </article>
 
@@ -895,6 +921,7 @@
                 <span class="chip">Venezuela · solo 7 ciudades</span><span class="chip">Colombia · muy pronto</span>
               </div>
               <a class="btn btn-oscuro" href="../don-gio-glasses/">Entrar a la tienda</a>
+              <p class="membresia-nota">Ver es libre. Para comprar necesitas tu membresía activa del Club — <a href="#club">hazte miembro</a>.</p>
             </div>
           </article>
 
@@ -910,6 +937,7 @@
                 <span class="chip">Venezuela · solo 7 ciudades</span><span class="chip">Colombia · muy pronto</span>
               </div>
               <a class="btn btn-oscuro" href="../don-gio-tech/">Entrar a la tienda</a>
+              <p class="membresia-nota">Ver es libre. Para comprar necesitas tu membresía activa del Club — <a href="#club">hazte miembro</a>.</p>
             </div>
           </article>
 
@@ -925,6 +953,7 @@
                 <span class="chip">EE. UU.</span><span class="chip">Venezuela · solo 7 ciudades</span><span class="chip">Colombia · muy pronto</span>
               </div>
               <a class="btn btn-oscuro" href="../don-gio-supply/">Entrar a la tienda</a>
+              <p class="membresia-nota">Ver es libre. Para comprar necesitas tu membresía activa del Club — <a href="#club">hazte miembro</a>.</p>
             </div>
           </article>
 
@@ -940,6 +969,7 @@
                 <span class="chip">Venezuela · solo 7 ciudades</span><span class="chip">Colombia · muy pronto</span>
               </div>
               <a class="btn btn-oscuro" href="../don-gio-salud/">Entrar a la tienda</a>
+              <p class="membresia-nota">Ver es libre. Para comprar necesitas tu membresía activa del Club — <a href="#club">hazte miembro</a>.</p>
             </div>
           </article>
 
@@ -952,14 +982,15 @@
       <div class="wrap">
         <span class="local-tag">Nivel 8 · Membresía</span>
         <h2>Club <span class="acento">Arenas Mall</span></h2>
-        <p class="sub"><b>Actívate y disfruta todos estos beneficios.</b> El club es la membresía de la casa: con ella, comprar tú mismo en Estados Unidos y enviar con Ocean Air Cargo Express te sale más fácil, más rápido y mejor atendido.</p>
+        <p class="sub"><b>Actívate y disfruta todos estos beneficios.</b> El club es la membresía de la casa: con ella, comprar tú mismo en Estados Unidos y enviar con Ocean Air Cargo Express te sale más fácil, más rápido y mejor atendido. El modelo es claro: <b>puedes ver todo Arenas Mall sin ser miembro; para comprar a través de Arenas Mall necesitas tu membresía activa del Club</b>.</p>
 
-        <div class="club-promo" role="region" aria-label="Gran Promoción de Apertura del Club Arenas Mall">
+        <div class="club-promo" role="region" aria-label="Apertura Inaugural del Club Arenas Mall: precios de lanzamiento y modelo de acceso">
           <p class="club-promo-kicker">Apertura Inaugural · Inaugural Opening</p>
           <h3>Gran Promoción <span class="acento">de Apertura</span></h3>
-          <p class="club-promo-big">Los primeros 1,000 miembros entran <strong>GRATIS</strong> — hasta nuevo aviso.</p>
-          <p>Es la <b>promoción de apertura</b> de Arenas Mall para los primeros 1,000 miembros: una membresía completa desde el primer día, con todos los beneficios del club. Mientras dure, <b>no pagas la membresía</b>. La gratuidad es <b>solo de la membresía</b> — no incluye productos ni envíos, que se pagan como siempre, cada uno en su momento. <b>Te avisaremos antes de empezar a cobrar</b>: ningún cobro de membresía comenzará sin aviso previo. Cuando el cobro comience, aplicarán los planes de abajo: $59.99 al año o $9.99 al mes.</p>
-          <p class="club-promo-en" lang="en">Inaugural Opening — Grand Opening Promotion: the first 1,000 members join FREE until further notice, with full membership from day one. Membership only — products and shipping are not included. We will notify you before any membership charge begins.</p>
+          <p class="club-promo-big">Precios de lanzamiento: <strong>$59.99 al año</strong> o <strong>$9.99 al mes</strong>. El Club cobra desde el primer día.</p>
+          <p>La <b>Apertura Inaugural</b> es el gran evento de lanzamiento de Arenas Mall, y estos son sus <b>precios de apertura</b>: la membresía se paga <b>desde el día uno</b>, completa, con todos los beneficios del club. La membresía es <b>solo la membresía</b> — no incluye productos ni envíos, que se pagan como siempre, cada uno en su momento.</p>
+          <p><b>Puedes ver todo.</b> Recorre las 13 tiendas, el directorio y los precios con total libertad, sin ser miembro. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club.</b></p>
+          <p class="club-promo-en" lang="en">Inaugural Opening — Grand Opening: launch pricing of $59.99/year or $9.99/month, charged from day one. You can browse the whole mall; buying through Arenas Mall requires an active Club membership. Membership only — products and shipping are not included.</p>
         </div>
 
         <ul class="beneficios">
@@ -990,18 +1021,18 @@
             <span class="plan-badge">La inteligente · Ahorra 50%</span>
             <p class="plan-nombre">Plan Anual</p>
             <p class="precio">$59.99 <small>/ año</small></p>
-            <p>Un solo pago al año y te olvidas. <b>Te ahorras $59.89, el 50%:</b> pagar mes a mes te saldría <b>$119.88 al año</b> ($9.99 × 12 meses), y con la anual pagas solo <b>$59.99 — o sea, unos $60 al año, como $5.00 al mes</b>. Es como pagar 6 meses y disfrutar los 12, con todos los beneficios del club activos todo el año. La anualidad <b>se cobra cada diciembre</b>: el mes en que la gente cobra su aguinaldo y está contenta. Si entras a mitad de año, pagas solo la parte proporcional hasta diciembre. <b>Durante la Apertura Inaugural, los primeros 1,000 miembros no pagan esta anualidad hasta nuevo aviso</b> — y se avisará antes de empezar a cobrar.</p>
+            <p>Un solo pago al año y te olvidas. <b>Te ahorras $59.89, el 50%:</b> pagar mes a mes te saldría <b>$119.88 al año</b> ($9.99 × 12 meses), y con la anual pagas solo <b>$59.99 — o sea, unos $60 al año, como $5.00 al mes</b>. Es como pagar 6 meses y disfrutar los 12, con todos los beneficios del club activos todo el año. La anualidad <b>se cobra cada diciembre</b>: el mes en que la gente cobra su aguinaldo y está contenta. Si entras a mitad de año, pagas solo la parte proporcional hasta diciembre. Es el <b>precio de lanzamiento de la Apertura Inaugural</b> y se cobra <b>desde el día uno</b>: sin membresía activa no se puede comprar a través de Arenas Mall.</p>
           </div>
           <div class="plan">
             <p class="plan-nombre">Plan Mensual · Flexible</p>
             <p class="precio">$9.99 <small>/ mes</small></p>
-            <p>Plan mensual flexible, sin compromiso de un año: entras y sales cuando quieras, pagando mes a mes. Eso sí, al final del año habrás pagado <b>$119.88 — el doble que la anual ($59.99)</b> — por eso la mayoría elige la anual. <b>Durante la Apertura Inaugural, los primeros 1,000 miembros no pagan la mensualidad hasta nuevo aviso</b> — y se avisará antes de empezar a cobrar.</p>
+            <p>Plan mensual flexible, sin compromiso de un año: entras y sales cuando quieras, pagando mes a mes. Eso sí, al final del año habrás pagado <b>$119.88 — el doble que la anual ($59.99)</b> — por eso la mayoría elige la anual. Es el <b>precio de lanzamiento de la Apertura Inaugural</b> y se cobra <b>desde el día uno</b>.</p>
           </div>
         </div>
 
         <form class="club-form" id="club-form" novalidate>
           <h3>Activar mi membresía</h3>
-          <p>Completa tus datos y toca el botón: tu solicitud de inscripción queda armada en texto, lista para copiar o descargar y enviarla. Así de simple. <b>Si estás entre los primeros 1,000 miembros de la Apertura Inaugural, tu membresía es GRATIS hasta nuevo aviso</b> — te avisaremos antes de empezar a cobrar.</p>
+          <p>Completa tus datos y toca el botón: tu solicitud de inscripción queda armada en texto, lista para copiar o descargar y enviarla. Así de simple. Elige tu plan — <b>anual $59.99 o mensual $9.99</b>, los precios de lanzamiento de la Apertura Inaugural — y la forma de pago que prefieres. <b>El Club cobra desde el día uno.</b></p>
           <div class="form-grid">
             <div class="campo">
               <label for="club-nombre">Tu nombre</label>
@@ -1014,8 +1045,7 @@
             <div class="campo">
               <label for="club-plan">Plan elegido</label>
               <select id="club-plan" name="plan">
-                <option value="apertura" selected>Apertura Inaugural — GRATIS para los primeros 1,000 (hasta nuevo aviso)</option>
-                <option value="anual">Anual — $59.99 al año (ahorras 50% · cobro cada diciembre)</option>
+                <option value="anual" selected>Anual — $59.99 al año (ahorras 50% · cobro cada diciembre)</option>
                 <option value="mensual">Mensual — $9.99 al mes</option>
               </select>
             </div>
@@ -1034,7 +1064,7 @@
             </div>
           </div>
           <p class="aviso" id="club-aviso">Falta tu nombre y tu país/ciudad para armar la solicitud.</p>
-          <button type="submit" class="btn btn-acento">Activar mi membresía · Apertura Inaugural</button>
+          <button type="submit" class="btn btn-acento">Activar mi membresía</button>
           <div class="club-salida" id="club-salida">
             <label for="club-texto">Tu solicitud de inscripción — cópiala y envíala</label>
             <textarea id="club-texto" readonly></textarea>
@@ -1043,7 +1073,7 @@
               <button type="button" class="btn btn-oscuro" id="club-descargar">Descargar (.txt)</button>
             </div>
           </div>
-          <p class="club-nota"><b>Gran Promoción de Apertura:</b> los primeros 1,000 miembros entran GRATIS hasta nuevo aviso — la gratuidad es solo de la membresía, no de productos ni envíos — y se avisará antes de empezar a cobrar. Cuando comience el cobro, para la membresía del Club solo quedan las formas viables: <b>tarjeta de crédito o débito (Visa, Mastercard, Amex, Discover), PayPal, Apple Pay / Google Pay, Zelle o transferencia bancaria (ACH), y cripto por procesador de pagos — Bitcoin (BTC) y stablecoins USDC / USDT</b>, que el procesador convierte a dólares. <b>Las tarjetas de regalo (gift cards) no pagan la membresía:</b> sirven solo para comprar dentro de la tienda que las emite. El cobro en línea se activa cuando la cuenta bancaria y el procesador de pagos de la compañía estén listos; mientras tanto, la inscripción se hace con esta solicitud en texto y el pago — en la forma que elegiste arriba — se coordina al recibirla. Si eliges cripto, te confirmamos la red y la billetera oficial del procesador antes de cualquier envío.</p>
+          <p class="club-nota"><b>Apertura Inaugural — el Club cobra desde el día uno:</b> la membresía se paga con los precios de lanzamiento — $59.99 al año o $9.99 al mes — y cubre solo la membresía: no incluye productos ni envíos, que se pagan aparte, cada uno en su momento. Para pagar la membresía del Club solo quedan las formas viables: <b>tarjeta de crédito o débito (Visa, Mastercard, Amex, Discover), PayPal, Apple Pay / Google Pay, Zelle o transferencia bancaria (ACH), y cripto por procesador de pagos — Bitcoin (BTC) y stablecoins USDC / USDT</b>, que el procesador convierte a dólares. <b>Las tarjetas de regalo (gift cards) no pagan la membresía:</b> sirven solo para comprar dentro de la tienda que las emite. El cobro en línea se activa cuando la cuenta bancaria y el procesador de pagos de la compañía estén listos; mientras tanto, la inscripción se hace con esta solicitud en texto y el pago — en la forma que elegiste arriba — se coordina al recibirla. Si eliges cripto, te confirmamos la red y la billetera oficial del procesador antes de cualquier envío.</p>
         </form>
       </div>
     </section>
@@ -1136,6 +1166,11 @@
             <p>Ocean Air despacha tu paquete y te lo entrega en tu casa. <b>En Venezuela, solo a Caracas, Maracay, Valencia, Barquisimeto, Acarigua, Guanare y Barinas — ninguna otra ciudad</b>, y cada ciudad tiene su tarifa oficial diferente, publicada en la <a href="#envios" style="color:var(--acento);font-weight:700">sección de envíos</a>. <b>El flete lo pagas al despachar o al recibir</b>, según la política del warehouse: algunas agencias cobran al momento de enviar y otras permiten pagar allá, al recibir.</p>
           </li>
         </ol>
+
+        <div class="acceso-nota">
+          <p><b>Puedes ver todo.</b> Recorre el directorio completo y entra a las tiendas de EE. UU. a mirar precios con total libertad. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club</b> — $59.99 al año o $9.99 al mes.</p>
+          <a class="btn btn-acento" href="#club">Hazte miembro del Club</a>
+        </div>
 
         <div class="dir-copiar" id="direccion-miami">
           <h3>Copia y pega esta dirección <span class="acento">en Amazon</span> o en la tienda donde compres<span class="dir-copiar-en">Copy and paste this address on Amazon or at the store where you shop</span></h3>
@@ -1814,7 +1849,7 @@
         </div>
 
         <div class="club-link">
-          <p><b>Con el Club Arenas Mall, no caminas solo en este proceso:</b> los miembros reciben su casillero en el warehouse de Miami y ayuda personal en cada paso — qué comprar, en qué tienda y cómo enviarlo hasta tu casa.</p>
+          <p><b>Puedes ver todo este directorio con total libertad.</b> Pero <b>para comprar con Arenas Mall necesitas tu membresía activa del Club</b>: los miembros reciben su casillero en el warehouse de Miami y ayuda personal en cada paso — qué comprar, en qué tienda y cómo enviarlo hasta tu casa.</p>
           <a class="btn btn-acento" href="#club">Ver el Club Arenas Mall</a>
         </div>
       </div>
@@ -2115,11 +2150,9 @@
             return;
           }
           aviso.style.display = 'none';
-          var planTxt = plan.value === 'apertura'
-            ? 'APERTURA INAUGURAL — GRATIS para los primeros 1,000 miembros, hasta nuevo aviso (solo la membresía; productos y envíos no incluidos; me avisarán antes de empezar a cobrar)'
-            : plan.value === 'anual'
-            ? 'ANUAL — $59.99 al año (ahorro del 50% frente a $119.88 pagando mes a mes; cobro cada diciembre; si entro a mitad de año, pago la parte proporcional hasta diciembre)'
-            : 'MENSUAL — $9.99 al mes';
+          var planTxt = plan.value === 'anual'
+            ? 'ANUAL — $59.99 al año (precio de lanzamiento de la Apertura Inaugural; ahorro del 50% frente a $119.88 pagando mes a mes; cobro cada diciembre; si entro a mitad de año, pago la parte proporcional hasta diciembre)'
+            : 'MENSUAL — $9.99 al mes (precio de lanzamiento de la Apertura Inaugural)';
           var pagoTxt = pago ? pago.value : 'Tarjeta de crédito / débito';
           var lineas = [
             'SOLICITUD DE MEMBRESÍA — CLUB ARENAS MALL',
