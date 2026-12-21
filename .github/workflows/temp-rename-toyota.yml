@@ -1,0 +1,17 @@
+name: Temp Rename Toyota
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename gio-toyota.html to index.html
+        run: |
+          git mv gio-toyota/gio-toyota.html gio-toyota/index.html
+          git config user.name "dongiotips"
+          git config user.email "dongiotips@users.noreply.github.com"
+          git commit -m "Rename gio-toyota.html to index.html"
+          git push
