@@ -1,0 +1,21 @@
+name: Temp Rename
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename arenas-mall.html to index.html
+        run: |
+          git rm index.html
+          git mv arenas-mall.html index.html
+          git config user.name "dongiotips"
+          git config user.email "dongiotips@users.noreply.github.com"
+          git commit -m "Rename arenas-mall.html to index.html"
+          git push
