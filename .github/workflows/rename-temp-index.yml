@@ -1,0 +1,19 @@
+name: Rename temp index
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename uploaded index to index.html
+        run: |
+          test -f index-famosas-upload.html
+          git mv index-famosas-upload.html index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Publish index.html with PayPal active"
+          git push
