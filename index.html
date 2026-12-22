@@ -852,6 +852,13 @@
       .famosas-chips .chip:hover { background: #e8b93e; color: var(--dark); }
       .famosas-chips .chip-star { background: #e8b93e; color: var(--dark); border-color: #e8b93e; }
       .famosas-chips .chip-star:hover { background: var(--on-dark); border-color: var(--on-dark); }
+      .famosas-busca { display: flex; align-items: center; gap: .6rem; background: var(--dark-2); border: 1.5px solid #e8b93e; border-radius: 999px; padding: .3rem .35rem .3rem 1rem; margin-top: 1.4rem; max-width: 640px; }
+      .famosas-busca svg { width: 22px; height: 22px; stroke: #e8b93e; flex: none; }
+      .famosas-busca input { flex: 1; min-width: 0; border: none; background: transparent; color: var(--on-dark); font: inherit; font-size: 1.02rem; padding: .55rem 0; }
+      .famosas-busca input:focus { outline: none; }
+      .famosas-busca input::placeholder { color: var(--on-dark-soft); }
+      .famosas-busca button { flex: none; border: none; cursor: pointer; background: #e8b93e; color: var(--dark); font-weight: 700; font-size: .98rem; padding: .55rem 1.15rem; border-radius: 999px; }
+      .famosas-busca button:hover { background: var(--on-dark); }
       .famosas-nota { color: var(--on-dark-soft); margin: 1.3rem 0 0; font-size: .95rem; }
     </style>
     <section class="famosas" id="famosas">
@@ -859,47 +866,52 @@
         <h2>Las grandes tiendas de EE. UU., <span class="acento">en un solo lugar</span></h2>
         <p class="famosas-sub">Las originales, las de verdad — entra, compra tú mismo y recibe en tu casa en Venezuela. <span class="famosas-en">The biggest U.S. stores, all in one place — shop them yourself and get it delivered to your home in Venezuela.</span></p>
         <div class="famosas-chips">
-          <a class="chip chip-star" href="https://www.amazon.com/?tag=arenasmall-20" target="_blank" rel="noopener">Amazon — compra aquí</a>
-          <a class="chip" href="https://www.costco.com" target="_blank" rel="noopener">Costco</a>
-          <a class="chip" href="https://www.walmart.com" target="_blank" rel="noopener">Walmart</a>
-          <a class="chip" href="https://www.target.com" target="_blank" rel="noopener">Target</a>
-          <a class="chip" href="https://www.nike.com" target="_blank" rel="noopener">Nike</a>
-          <a class="chip" href="https://www.adidas.com" target="_blank" rel="noopener">Adidas</a>
-          <a class="chip" href="https://www.apple.com" target="_blank" rel="noopener">Apple</a>
-          <a class="chip" href="https://www.samsung.com/us/" target="_blank" rel="noopener">Samsung</a>
-          <a class="chip" href="https://www.bestbuy.com" target="_blank" rel="noopener">Best Buy</a>
-          <a class="chip" href="https://www.macys.com" target="_blank" rel="noopener">Macy&rsquo;s</a>
-          <a class="chip" href="https://www.ebay.com" target="_blank" rel="noopener">eBay</a>
-          <a class="chip" href="https://us.shein.com" target="_blank" rel="noopener">SHEIN</a>
-          <a class="chip" href="https://www.zara.com/us/" target="_blank" rel="noopener">Zara</a>
-          <a class="chip" href="https://www2.hm.com/en_us/index.html" target="_blank" rel="noopener">H&amp;M</a>
-          <a class="chip" href="https://www.levi.com/US/en_US/" target="_blank" rel="noopener">Levi&rsquo;s</a>
-          <a class="chip" href="https://www.sephora.com" target="_blank" rel="noopener">Sephora</a>
-          <a class="chip" href="https://www.ulta.com" target="_blank" rel="noopener">Ulta Beauty</a>
-          <a class="chip" href="https://www.homedepot.com" target="_blank" rel="noopener">Home Depot</a>
-          <a class="chip" href="https://www.lowes.com" target="_blank" rel="noopener">Lowe&rsquo;s</a>
-          <a class="chip" href="https://www.ikea.com/us/en/" target="_blank" rel="noopener">IKEA</a>
-          <a class="chip" href="https://www.lego.com/en-us" target="_blank" rel="noopener">LEGO</a>
-          <a class="chip" href="https://www.disneystore.com" target="_blank" rel="noopener">Disney Store</a>
-          <a class="chip" href="https://www.samsclub.com" target="_blank" rel="noopener">Sam&rsquo;s Club</a>
-          <a class="chip" href="https://www.kohls.com" target="_blank" rel="noopener">Kohl&rsquo;s</a>
-          <a class="chip" href="https://www.jcpenney.com" target="_blank" rel="noopener">JCPenney</a>
-          <a class="chip" href="https://www.footlocker.com" target="_blank" rel="noopener">Foot Locker</a>
-          <a class="chip" href="https://www.newbalance.com" target="_blank" rel="noopener">New Balance</a>
-          <a class="chip" href="https://www.underarmour.com" target="_blank" rel="noopener">Under Armour</a>
-          <a class="chip" href="https://www.microsoft.com" target="_blank" rel="noopener">Microsoft</a>
-          <a class="chip" href="https://www.gamestop.com" target="_blank" rel="noopener">GameStop</a>
-          <a class="chip" href="https://www.cvs.com" target="_blank" rel="noopener">CVS</a>
-          <a class="chip" href="https://www.walgreens.com" target="_blank" rel="noopener">Walgreens</a>
-          <a class="chip" href="https://www.wayfair.com" target="_blank" rel="noopener">Wayfair</a>
-          <a class="chip" href="https://www.chewy.com" target="_blank" rel="noopener">Chewy</a>
-          <a class="chip" href="https://www.petsmart.com" target="_blank" rel="noopener">PetSmart</a>
-          <a class="chip" href="https://www.zappos.com" target="_blank" rel="noopener">Zappos</a>
-          <a class="chip" href="https://www.skechers.com" target="_blank" rel="noopener">Skechers</a>
-          <a class="chip" href="https://www.staples.com" target="_blank" rel="noopener">Staples</a>
-          <a class="chip" href="https://www.dell.com" target="_blank" rel="noopener">Dell</a>
-          <a class="chip" href="https://www.hp.com" target="_blank" rel="noopener">HP</a>
+          <a class="chip chip-star" href="https://www.amazon.com/?tag=arenasmall-20" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=amazon.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Amazon — compra aquí</a>
+          <a class="chip" href="https://www.costco.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=costco.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Costco</a>
+          <a class="chip" href="https://www.walmart.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=walmart.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Walmart</a>
+          <a class="chip" href="https://www.target.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=target.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Target</a>
+          <a class="chip" href="https://www.nike.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=nike.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Nike</a>
+          <a class="chip" href="https://www.adidas.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=adidas.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Adidas</a>
+          <a class="chip" href="https://www.apple.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=apple.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Apple</a>
+          <a class="chip" href="https://www.samsung.com/us/" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=samsung.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Samsung</a>
+          <a class="chip" href="https://www.bestbuy.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=bestbuy.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Best Buy</a>
+          <a class="chip" href="https://www.macys.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=macys.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Macy&rsquo;s</a>
+          <a class="chip" href="https://www.ebay.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=ebay.com&sz=64" alt="" loading="lazy" onerror="this.remove()">eBay</a>
+          <a class="chip" href="https://us.shein.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=shein.com&sz=64" alt="" loading="lazy" onerror="this.remove()">SHEIN</a>
+          <a class="chip" href="https://www.zara.com/us/" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=zara.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Zara</a>
+          <a class="chip" href="https://www2.hm.com/en_us/index.html" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=hm.com&sz=64" alt="" loading="lazy" onerror="this.remove()">H&amp;M</a>
+          <a class="chip" href="https://www.levi.com/US/en_US/" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=levi.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Levi&rsquo;s</a>
+          <a class="chip" href="https://www.sephora.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=sephora.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Sephora</a>
+          <a class="chip" href="https://www.ulta.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=ulta.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Ulta Beauty</a>
+          <a class="chip" href="https://www.homedepot.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=homedepot.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Home Depot</a>
+          <a class="chip" href="https://www.lowes.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=lowes.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Lowe&rsquo;s</a>
+          <a class="chip" href="https://www.ikea.com/us/en/" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=ikea.com&sz=64" alt="" loading="lazy" onerror="this.remove()">IKEA</a>
+          <a class="chip" href="https://www.lego.com/en-us" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=lego.com&sz=64" alt="" loading="lazy" onerror="this.remove()">LEGO</a>
+          <a class="chip" href="https://www.disneystore.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=disneystore.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Disney Store</a>
+          <a class="chip" href="https://www.samsclub.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=samsclub.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Sam&rsquo;s Club</a>
+          <a class="chip" href="https://www.kohls.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=kohls.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Kohl&rsquo;s</a>
+          <a class="chip" href="https://www.jcpenney.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=jcpenney.com&sz=64" alt="" loading="lazy" onerror="this.remove()">JCPenney</a>
+          <a class="chip" href="https://www.footlocker.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=footlocker.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Foot Locker</a>
+          <a class="chip" href="https://www.newbalance.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=newbalance.com&sz=64" alt="" loading="lazy" onerror="this.remove()">New Balance</a>
+          <a class="chip" href="https://www.underarmour.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=underarmour.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Under Armour</a>
+          <a class="chip" href="https://www.microsoft.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Microsoft</a>
+          <a class="chip" href="https://www.gamestop.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=gamestop.com&sz=64" alt="" loading="lazy" onerror="this.remove()">GameStop</a>
+          <a class="chip" href="https://www.cvs.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=cvs.com&sz=64" alt="" loading="lazy" onerror="this.remove()">CVS</a>
+          <a class="chip" href="https://www.walgreens.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=walgreens.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Walgreens</a>
+          <a class="chip" href="https://www.wayfair.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=wayfair.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Wayfair</a>
+          <a class="chip" href="https://www.chewy.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=chewy.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Chewy</a>
+          <a class="chip" href="https://www.petsmart.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=petsmart.com&sz=64" alt="" loading="lazy" onerror="this.remove()">PetSmart</a>
+          <a class="chip" href="https://www.zappos.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=zappos.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Zappos</a>
+          <a class="chip" href="https://www.skechers.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=skechers.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Skechers</a>
+          <a class="chip" href="https://www.staples.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=staples.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Staples</a>
+          <a class="chip" href="https://www.dell.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=dell.com&sz=64" alt="" loading="lazy" onerror="this.remove()">Dell</a>
+          <a class="chip" href="https://www.hp.com" target="_blank" rel="noopener"><img class="chip-logo" src="https://www.google.com/s2/favicons?domain=hp.com&sz=64" alt="" loading="lazy" onerror="this.remove()">HP</a>
         </div>
+        <form class="famosas-busca" id="busca-top" role="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input id="busca-top-input" type="search" placeholder="¿Prefieres escribirla? Escribe tu tienda… ej. Walmart, Nike, Chewy" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Busca tu tienda" />
+          <button type="submit">Buscar</button>
+        </form>
         <p class="famosas-nota">Y bajando encuentras <b>nuestras 13 tiendas por niveles</b> — y el buscador con todo el directorio. <i>Scroll down for our 13 stores by level — and the search with the full directory.</i></p>
       </div>
     </section>
@@ -2608,6 +2620,23 @@
               hecho(copiarConFallback());
             }
           });
+        });
+      })();
+    </script>
+  <script>
+      (function () {
+        var form = document.getElementById('busca-top');
+        if (!form) return;
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var q = document.getElementById('busca-top-input').value || '';
+          var main = document.getElementById('buscador-input');
+          var destino = document.getElementById('buscador-tiendas');
+          if (main) {
+            main.value = q;
+            main.dispatchEvent(new Event('input', { bubbles: true }));
+          }
+          if (destino) destino.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
       })();
     </script>
