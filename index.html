@@ -490,6 +490,7 @@
       .pagos-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin-bottom: 1.4rem; }
       .pago-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.6rem 1.7rem; }
       .pago-card.cripto { background: var(--dark); color: var(--on-dark); border-color: var(--dark); }
+      .pronto-badge { display: inline-block; background: #e8b34b; color: #171307; font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; font-size: 1.05rem; padding: .32rem .85rem; border-radius: 999px; margin-bottom: .9rem; }
       .pago-card h3 { font-size: 1.55rem; margin: 0 0 .45rem; font-weight: 700; line-height: 1.1; display: flex; align-items: center; gap: .6rem; }
       .pago-card h3 svg { width: 26px; height: 26px; stroke: var(--acento); flex: none; }
       .pago-card.cripto h3 svg { stroke: #e8b34b; }
@@ -1178,13 +1179,14 @@
         </div>
 
         <div class="pago-card cripto" style="margin-bottom:1.4rem">
+          <span class="pronto-badge">Muy pronto · Coming soon</span>
           <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6.5a3.5 3.5 0 0 1 0 7H9zM9 11h7.5a3.5 3.5 0 0 1 0 7H9z"/><path d="M9 4v14M12 2.5V4M12 18v1.5M15 2.5V4M15 18v1.5"/></svg>Bitcoin, cripto <span class="acento">y stablecoins</span></h3>
           <ul class="coin-list">
             <li class="destacado">₿ Bitcoin · BTC</li><li class="destacado">USDC · Stablecoin</li><li class="destacado">USDT · Stablecoin</li>
           </ul>
-          <p>¿Tienes cripto? Para la casa, lo viable es cobrarla <b>por un procesador de pagos</b>, no a una billetera suelta: el procesador congela el monto y deposita <b>dólares</b> en la cuenta de la compañía. Por esa vía solo quedan <b>Bitcoin (BTC)</b> y las <b>stablecoins USDC y USDT</b>.</p>
-          <p><b>Las stablecoins son las más prácticas para pagar</b> — <b>USDC y USDT</b> — porque son monedas estables ligadas <b>1 a 1 con el dólar</b>: pagas $50 y son $50, sin que el precio se mueva mientras pagas, como sí puede pasar con Bitcoin. Así sirve para tu <b>membresía del Club Arenas Mall</b> y los servicios de la casa, y en las tiendas de EE. UU. que acepten cripto al pagar.</p>
-          <p>Ojo honesto: pagar con cripto <b>no tiene la misma protección de contracargo (chargeback) que una tarjeta de crédito</b> y la red puede cobrar su comisión. Por eso aquí siempre confirmamos antes: red correcta, billetera oficial y monto exacto.</p>
+          <p><b>Todavía no está activo:</b> el pago con criptomonedas <b>llega muy pronto</b>, pero hoy <b>no se puede pagar la membresía del Club ni los servicios de la casa con Bitcoin (BTC), USDC o USDT</b>. Cuando se active, la forma viable de cobrarla será <b>por un procesador de pagos</b>, no a una billetera suelta: el procesador congelará el monto y depositará <b>dólares</b> en la cuenta de la compañía. Por esa vía solo quedarán <b>Bitcoin (BTC)</b> y las <b>stablecoins USDC y USDT</b>.</p>
+          <p><b>Las stablecoins serán las más prácticas para pagar</b> — <b>USDC y USDT</b> — porque son monedas estables ligadas <b>1 a 1 con el dólar</b>: pagas $50 y son $50, sin que el precio se mueva mientras pagas, como sí puede pasar con Bitcoin. Así servirá para tu <b>membresía del Club Arenas Mall</b> y los servicios de la casa, y en las tiendas de EE. UU. que acepten cripto al pagar.</p>
+          <p>Ojo honesto: cuando esta opción se active, pagar con cripto <b>no tendrá la misma protección de contracargo (chargeback) que una tarjeta de crédito</b> y la red puede cobrar su comisión. Por eso aquí siempre confirmaremos antes: red correcta, billetera oficial y monto exacto.</p>
         </div>
 
         <div class="pago-card" style="margin-bottom:1.4rem">
