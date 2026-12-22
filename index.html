@@ -848,7 +848,8 @@
       .famosas-sub { color: var(--on-dark-soft); max-width: 68ch; margin: 0 0 1.4rem; font-size: 1.02rem; }
       .famosas-en { display: block; font-size: .92rem; margin-top: .3rem; }
       .famosas-chips { display: flex; flex-wrap: wrap; gap: .55rem; }
-      .famosas-chips .chip { display: inline-block; padding: .5rem 1rem; border: 1px solid #e8b93e; border-radius: 999px; color: var(--on-dark); text-decoration: none; font-weight: 600; font-size: .98rem; background: var(--dark-2); }
+      .famosas-chips .chip { display: inline-flex; align-items: center; gap: .45rem; padding: .5rem 1rem; border: 1px solid #e8b93e; border-radius: 999px; color: var(--on-dark); text-decoration: none; font-weight: 600; font-size: .98rem; background: var(--dark-2); }
+      .chip-logo { width: 20px; height: 20px; border-radius: 50%; background: #fff; padding: 2px; box-sizing: border-box; flex: none; }
       .famosas-chips .chip:hover { background: #e8b93e; color: var(--dark); }
       .famosas-chips .chip-star { background: #e8b93e; color: var(--dark); border-color: #e8b93e; }
       .famosas-chips .chip-star:hover { background: var(--on-dark); border-color: var(--on-dark); }
@@ -909,7 +910,7 @@
         </div>
         <form class="famosas-busca" id="busca-top" role="search">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
-          <input id="busca-top-input" type="search" placeholder="¿Prefieres escribirla? Escribe tu tienda… ej. Walmart, Nike, Chewy" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Busca tu tienda" />
+          <input id="busca-top-input" type="search" placeholder="Escribe tu tienda… ej. Walmart, Nike" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Busca tu tienda" />
           <button type="submit">Buscar</button>
         </form>
         <p class="famosas-nota">Y bajando encuentras <b>nuestras 13 tiendas por niveles</b> — y el buscador con todo el directorio. <i>Scroll down for our 13 stores by level — and the search with the full directory.</i></p>
