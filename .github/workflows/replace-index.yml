@@ -1,0 +1,21 @@
+name: Replace index.html with arenas-mall.html
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace index.html
+        run: |
+          mv arenas-mall.html index.html
+          git config user.name "dongiotips"
+          git config user.email "dongiotips@users.noreply.github.com"
+          git add index.html arenas-mall.html
+          git commit -m "Rename arenas-mall.html to index.html" || echo "Nothing to commit"
+          git push
