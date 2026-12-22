@@ -11,9 +11,9 @@ jobs:
       - name: Rename uploaded index to index.html
         run: |
           test -f index-famosas-upload.html
-          git mv index-famosas-upload.html index.html
+          mv -f index-famosas-upload.html index.html
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html
+          git add -A
           git commit -m "Publish index.html with PayPal active"
           git push
