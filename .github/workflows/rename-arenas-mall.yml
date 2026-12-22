@@ -1,0 +1,20 @@
+name: Renombrar arenas-mall a index
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Renombrar arenas-mall.html a index.html
+        run: |
+          git mv arenas-mall.html index.html
+          git config user.name "dongiotips"
+          git config user.email "dongiotips@users.noreply.github.com"
+          git commit -m "Renombrar arenas-mall.html a index.html"
+          git push
