@@ -645,8 +645,16 @@
         padding: .45rem .95rem; border-radius: 8px; border: 1.5px dashed var(--line);
         background: transparent; color: var(--ink-soft); cursor: not-allowed; min-height: 2.5rem;
       }
+      a.prep-btn.activo {
+        border: 1.5px solid var(--acento); background: var(--acento); color: #fff;
+        cursor: pointer; text-decoration: none;
+      }
+      a.prep-btn.activo:hover { background: var(--acento-dark); border-color: var(--acento-dark); }
+      @media (prefers-color-scheme: dark) { a.prep-btn.activo { color: #171307; } a.prep-btn.activo:hover { color: #171307; } }
       .prep-nota { border-top: 1px dashed var(--line); padding-top: 1rem; margin: 0; color: var(--ink-soft); font-size: .95rem; }
       .prep-nota b { color: var(--ink); }
+      .aviso-afiliados { border-top: 1px dashed var(--line); padding-top: .85rem; margin: .9rem 0 0; color: var(--ink-soft); font-size: .85rem; line-height: 1.5; }
+      .aviso-afiliados .aviso-en { display: block; margin-top: .35rem; font-size: .8rem; opacity: .85; }
       @media (max-width: 900px) { .prep-grid { grid-template-columns: 1fr 1fr; } }
       @media (max-width: 560px) { .prep-grid { grid-template-columns: 1fr; } .prep { padding: 1.2rem 1.1rem 1.3rem; } }
 
@@ -1414,11 +1422,11 @@
 
           <ul class="prep-grid">
             <li class="prep-cat">Las más pedidas · <span class="acento">Generales</span></li>
-            <li class="prep-item destacada" data-store="Amazon" data-url="https://www.amazon.com" data-status="preparado-sin-publicar">
+            <li class="prep-item destacada" data-store="Amazon" data-url="https://www.amazon.com/?tag=arenasmall-20" data-status="activo">
               <div class="prep-item-top"><h4>Amazon</h4><span class="prep-listo">✓ Listo</span></div>
               <p>De todo: hogar, tecnología, herramientas, ropa, repuestos y más. La tienda general más grande de EE. UU.</p>
               <span class="prep-url">amazon.com</span>
-              <span class="prep-btn" aria-disabled="true">Pendiente de activación</span>
+              <a class="prep-btn activo" href="https://www.amazon.com/?tag=arenasmall-20" target="_blank" rel="noopener">Ir a Amazon →</a>
             </li>
             <li class="prep-item destacada" data-store="Walmart" data-url="https://www.walmart.com" data-status="preparado-sin-publicar">
               <div class="prep-item-top"><h4>Walmart</h4><span class="prep-listo">✓ Listo</span></div>
@@ -1916,6 +1924,7 @@
           </ul>
 
           <p class="prep-nota"><b>El criterio de esta lista:</b> todas son tiendas de Estados Unidos que <b>venden en línea y despachan a direcciones dentro del país</b> — por eso tu compra puede llegar al warehouse de Miami y de ahí salir para Venezuela. La lista cubre <b>todo, sin dejar categorías por fuera</b>: adultos, niños y bebés, juguetes, mascotas y animales de todo tipo, hogar, oficina y lo demás — y en cada tarjeta lees las <b>características</b> de la tienda para saber exactamente qué buscar ahí. Cada tienda pone sus reglas: productos, costo del envío interno hasta Miami y formas de pago las define ella. <b>Cómo quedan:</b> por ahora cada tarjeta guarda solo la dirección oficial limpia de la tienda, <b>sin código de referido</b>. Cuando la cuenta bancaria de Don Gio Group LLC esté abierta, se reemplaza cada enlace base por el enlace oficial con el código de Arenas Mall — para que la tienda sepa que el cliente vino por aquí — y los botones pasan de «Pendiente de activación» a enlaces vivos, todos el mismo día. Mientras tanto, el directorio de arriba sigue como guía de nombres y categorías.</p>
+          <p class="aviso-afiliados">Aviso: algunos enlaces de esta página son enlaces de afiliado. Si compras a través de ellos, Arenas Mall puede ganar una comisión sin costo extra para ti. Como Afiliado de Amazon, gano dinero por las compras elegibles.<span class="aviso-en">Disclosure: Some links on this page are affiliate links. If you buy through them, Arenas Mall may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</span></p>
         </div>
 
         <div class="club-link">
