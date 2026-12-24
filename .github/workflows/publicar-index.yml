@@ -1,0 +1,17 @@
+name: publicar-index
+on: workflow_dispatch
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reemplazar index
+        run: |
+          mv -f index-nuevo-temporal.html index.html
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Actualizar index (auditoria dorados)" || echo "sin cambios"
+          git push
