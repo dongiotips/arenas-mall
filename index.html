@@ -2768,5 +2768,38 @@
         });
       })();
     </script>
+  <!-- MUSICA DE FONDO - ARENAS MALL -->
+  <audio id="am-musica" src="musica-fondo.mp3" loop preload="none"></audio>
+  <button id="am-musica-btn" type="button" aria-label="Musica de fondo" style="position:fixed;right:16px;bottom:16px;z-index:9999;background:linear-gradient(135deg,#f3d27a,#c9962e);color:#231a04;border:1px solid #8a6414;border-radius:999px;padding:11px 18px;font-size:15px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.45);cursor:pointer;font-family:inherit;">&#127927; M&uacute;sica</button>
+  <p style="text-align:center;font-size:11px;color:#8f8574;margin:26px 12px 8px;">M&uacute;sica de fondo: &laquo;Lobby Time&raquo; &middot; Kevin MacLeod (incompetech.com) &middot; Licencia CC BY 4.0</p>
+  <script>
+    (function () {
+      var audio = document.getElementById('am-musica');
+      var btn = document.getElementById('am-musica-btn');
+      if (!audio || !btn) return;
+      audio.volume = 0;
+      var encendida = false;
+      function subirVolumen() {
+        var v = 0;
+        var t = setInterval(function () {
+          v += 0.05;
+          if (v >= 0.45) { v = 0.45; clearInterval(t); }
+          audio.volume = v;
+        }, 120);
+      }
+      function encender() {
+        if (encendida) return;
+        var p = audio.play();
+        if (p && p.then) { p.then(function () { encendida = true; btn.innerHTML = '&#9208; M&uacute;sica'; subirVolumen(); }).catch(function () {}); }
+      }
+      document.addEventListener('pointerdown', encender, { once: true });
+      document.addEventListener('keydown', encender, { once: true });
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (audio.paused) { audio.play(); encendida = true; btn.innerHTML = '&#9208; M&uacute;sica'; if (audio.volume === 0) subirVolumen(); }
+        else { audio.pause(); btn.innerHTML = '&#127927; M&uacute;sica'; }
+      });
+    })();
+  </script>
   </body>
 </html>
