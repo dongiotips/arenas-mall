@@ -1,0 +1,22 @@
+name: Publish temp index
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish updated index
+        run: |
+          test -f index-nuevo.html
+          mv -f index-nuevo.html index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish updated index.html (2026-12-24)" || exit 0
+          git push
