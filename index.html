@@ -1265,11 +1265,23 @@
                 <input type="email" id="cortesia-correo" name="cortesia-correo" autocomplete="email">
               </div>
               <div class="campo">
+                <label for="cortesia-direccion">Dirección de entrega en Venezuela *</label>
+                <input type="text" id="cortesia-direccion" name="cortesia-direccion" autocomplete="street-address" required>
+              </div>
+              <div class="campo">
+                <label for="cortesia-ciudad">Ciudad *</label>
+                <input type="text" id="cortesia-ciudad" name="cortesia-ciudad" required>
+              </div>
+              <div class="campo">
+                <label for="cortesia-whatsapp">Teléfono WhatsApp *</label>
+                <input type="tel" id="cortesia-whatsapp" name="cortesia-whatsapp" autocomplete="tel" required>
+              </div>
+              <div class="campo">
                 <label for="cortesia-quien">¿Quién te regaló la membresía? (opcional)</label>
                 <input type="text" id="cortesia-quien" name="cortesia-quien">
               </div>
             </div>
-            <p class="club-aviso" id="cortesia-aviso" style="display:none">Falta tu nombre y tu correo para armar tu activación.</p>
+            <p class="club-aviso" id="cortesia-aviso" style="display:none">Completa todos los campos obligatorios: nombre, correo, dirección de entrega en Venezuela, ciudad y teléfono WhatsApp.</p>
             <button type="button" class="btn" id="cortesia-armar" style="background:#2fbf71;color:#ffffff;border-radius:12px;border:none;cursor:pointer;font-weight:700;margin-top:.6rem">Armar mi activación</button>
             <div id="cortesia-salida" style="display:none;margin-top:1rem">
               <label for="cortesia-texto">Tu activación de cortesía — envíala y listo</label>
@@ -1301,11 +1313,23 @@
                 <input type="email" id="invitado-correo" name="invitado-correo" autocomplete="email">
               </div>
               <div class="campo">
+                <label for="invitado-direccion">Dirección de entrega en Venezuela *</label>
+                <input type="text" id="invitado-direccion" name="invitado-direccion" autocomplete="street-address" required>
+              </div>
+              <div class="campo">
+                <label for="invitado-ciudad">Ciudad *</label>
+                <input type="text" id="invitado-ciudad" name="invitado-ciudad" required>
+              </div>
+              <div class="campo">
+                <label for="invitado-whatsapp">Teléfono WhatsApp *</label>
+                <input type="tel" id="invitado-whatsapp" name="invitado-whatsapp" autocomplete="tel" required>
+              </div>
+              <div class="campo">
                 <label for="invitado-quien">¿Quién de la gerencia te invitó?</label>
                 <input type="text" id="invitado-quien" name="invitado-quien">
               </div>
             </div>
-            <p class="club-aviso" id="invitado-aviso" style="display:none">Falta tu nombre y tu correo para armar tu solicitud.</p>
+            <p class="club-aviso" id="invitado-aviso" style="display:none">Completa todos los campos obligatorios: nombre, correo, dirección de entrega en Venezuela, ciudad y teléfono WhatsApp.</p>
             <button type="button" class="btn" id="invitado-armar" style="background:#7dd3fc;color:#0c2d48;border-radius:12px;border:none;cursor:pointer;font-weight:700;margin-top:.6rem">Armar mi solicitud</button>
             <div id="invitado-salida" style="display:none;margin-top:1rem">
               <label for="invitado-texto">Tu solicitud de 2 meses — envíala y listo</label>
@@ -2557,6 +2581,9 @@
         var nombre = document.getElementById('cortesia-nombre');
         var correo = document.getElementById('cortesia-correo');
         var quien = document.getElementById('cortesia-quien');
+        var direccion = document.getElementById('cortesia-direccion');
+        var ciudad = document.getElementById('cortesia-ciudad');
+        var whatsapp = document.getElementById('cortesia-whatsapp');
         var aviso = document.getElementById('cortesia-aviso');
         var armar = document.getElementById('cortesia-armar');
         var salida = document.getElementById('cortesia-salida');
@@ -2575,10 +2602,13 @@
           var n = nombre.value.trim();
           var c = correo.value.trim();
           var q = quien.value.trim();
-          if (!n || !c) {
+          var d = direccion.value.trim();
+          var ci = ciudad.value.trim();
+          var w = whatsapp.value.trim();
+          if (!n || !c || !d || !ci || !w) {
             aviso.style.display = 'block';
             salida.style.display = 'none';
-            (n ? correo : nombre).focus();
+            (!n ? nombre : !c ? correo : !d ? direccion : !ci ? ciudad : whatsapp).focus();
             return;
           }
           aviso.style.display = 'none';
@@ -2587,6 +2617,9 @@
             '=======================================================',
             'Nombre: ' + n,
             'Correo: ' + c,
+            'Dirección de entrega en Venezuela: ' + d,
+            'Ciudad: ' + ci,
+            'Teléfono WhatsApp: ' + w,
             'Regalo de la gerencia' + (q ? ' — referido por: ' + q : ''),
             '',
             'Soy familia de la casa y tengo un regalo de membresía de la',
@@ -2639,6 +2672,9 @@
         var nombre = document.getElementById('invitado-nombre');
         var correo = document.getElementById('invitado-correo');
         var quien = document.getElementById('invitado-quien');
+        var direccion = document.getElementById('invitado-direccion');
+        var ciudad = document.getElementById('invitado-ciudad');
+        var whatsapp = document.getElementById('invitado-whatsapp');
         var aviso = document.getElementById('invitado-aviso');
         var armar = document.getElementById('invitado-armar');
         var salida = document.getElementById('invitado-salida');
@@ -2657,10 +2693,13 @@
           var n = nombre.value.trim();
           var c = correo.value.trim();
           var q = quien.value.trim();
-          if (!n || !c) {
+          var d = direccion.value.trim();
+          var ci = ciudad.value.trim();
+          var w = whatsapp.value.trim();
+          if (!n || !c || !d || !ci || !w) {
             aviso.style.display = 'block';
             salida.style.display = 'none';
-            (n ? correo : nombre).focus();
+            (!n ? nombre : !c ? correo : !d ? direccion : !ci ? ciudad : whatsapp).focus();
             return;
           }
           aviso.style.display = 'none';
@@ -2669,6 +2708,9 @@
             '=======================================================',
             'Nombre: ' + n,
             'Correo: ' + c,
+            'Dirección de entrega en Venezuela: ' + d,
+            'Ciudad: ' + ci,
+            'Teléfono WhatsApp: ' + w,
             'Invitación de la gerencia' + (q ? ' — me invitó: ' + q : ''),
             '',
             'Soy amigo(a) / conocido(a) / cliente de la casa y la gerencia de',
