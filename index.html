@@ -1037,7 +1037,7 @@
           </li>
         </ol>
         <div class="acceso-nota">
-          <p><b>Puedes ver todo.</b> Recorre las tiendas, el directorio y los precios con total libertad, sin ser miembro. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club</b> — $59.99 al año o $9.99 al mes.</p>
+          <p><b>Puedes ver todo.</b> Recorre las tiendas, el directorio y los precios con total libertad, sin ser miembro. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club</b> — 🎉 <b>$10 el primer año</b> en la Gran Promoción de Apertura, solo para el primer millón de personas.</p>
           <a class="btn btn-acento" href="#club">Hazte miembro del Club</a>
         </div>
         <p class="sin-inventario"><b>Queda claro:</b> Arenas Mall no le compra nada a nadie. Somos la plataforma que te apoya para que tú compres en Estados Unidos y recibas tu mercancía en Venezuela. Tú compras en la tienda, el warehouse la recibe en Miami y te la envía a tu casa.</p>
@@ -1051,7 +1051,7 @@
         <p class="sub">Como un centro comercial de verdad, cada tienda tiene su nivel — y conserva su nombre Don Gio: <b>Nivel 1 Ropa, Nivel 2 Repuestos, Nivel 3 Zapatos, Nivel 4 Lentes, Nivel 5 Tecnología, Nivel 6 Belleza profesional y Nivel 7 Salud</b>. Una misma casa y las mismas reglas claras: tú compras en línea en Estados Unidos, tu compra llega al warehouse en Miami y el warehouse te la envía a tu casa. Entra a la tienda que necesitas para ver qué puedes comprar tú mismo.</p>
 
         <div class="acceso-nota">
-          <p><b>Puedes ver todo.</b> Entra a cada tienda y mira con total libertad. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club</b> — $59.99 al año o $9.99 al mes.</p>
+          <p><b>Puedes ver todo.</b> Entra a cada tienda y mira con total libertad. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club</b> — 🎉 <b>$10 el primer año</b> en la Gran Promoción de Apertura, solo para el primer millón de personas.</p>
           <a class="btn btn-acento" href="#club">Hazte miembro del Club</a>
         </div>
 
@@ -1225,14 +1225,19 @@
           </div>
         </div>
 
-        <div class="plan-grid">
+        <div class="plan-grid" style="grid-template-columns:1fr">
           <div class="plan destacado">
             <span class="plan-badge">🎉 Gran Promoción · Primer millón</span>
             <p class="plan-nombre">Plan Anual · Apertura</p>
             <p class="precio">$10 <small>/ primer año</small></p>
             <p>🎉 <b>Gran Promoción de Apertura:</b> tu primer año por solo <b>$10</b> — menos de $1 al mes — si estás entre el <b>primer millón de personas</b>. El precio de apertura sube cada año, claro y sin sorpresas: <b>año 1: $10 · año 2: $20 · año 3: $30 · año 4: $40</b>, hasta el precio normal de <b>$59.99 al año</b>. Entra ahora y asegura tu lugar: <b>el que espera, paga más</b>. Todos los beneficios del club activos desde el día uno.</p>
             <a class="btn btn-acento" href="https://buy.stripe.com/4gM00ldgjgKRa2idTh1sQ02" target="_blank" rel="noopener" style="margin-top:1.1rem;align-self:flex-start">Quiero mi primer año por $10</a>
-            <p style="margin:.7rem 0 0;font-size:.9rem;opacity:.85">¿Prefieres el plan anual regular? <a href="https://buy.stripe.com/aFa28t5NR3Y54HY6qP1sQ00" target="_blank" rel="noopener" style="color:var(--acento);font-weight:700">Pagar $59.99/año</a></p>
+          </div>
+          <div class="plan">
+            <p class="plan-nombre">Plan Anual · Precio original</p>
+            <p class="precio">$59.99 <small>/ año</small></p>
+            <p>El <b>precio original</b> de la membresía del Club: <b>$59.99 al año</b>, con todos los beneficios activos desde el día uno. Es el precio al que llega la escalera de la Gran Promoción ($10 → $20 → $30 → $40 → $59.99) y el que pagará quien entre cuando se acabe el primer millón.</p>
+            <a class="btn btn-acento" href="https://buy.stripe.com/aFa28t5NR3Y54HY6qP1sQ00" target="_blank" rel="noopener" style="margin-top:1.1rem;align-self:flex-start">Pagar $59.99/año</a>
           </div>
           <div class="plan">
             <p class="plan-nombre">Plan Mensual · Flexible</p>
@@ -1329,7 +1334,7 @@
 
         <form class="club-form" id="club-form" novalidate>
           <h3>Activar mi membresía</h3>
-          <p>Completa tus datos y toca el botón: tu solicitud de inscripción queda armada en texto, lista para copiar o descargar y enviarla. Así de simple. Elige tu plan — <b>anual $59.99 o mensual $9.99</b>, los precios de lanzamiento de la Apertura Inaugural — y la forma de pago que prefieres. <b>El Club cobra desde el día uno.</b></p>
+          <p>Completa tus datos y toca el botón: tu solicitud de inscripción queda armada en texto, lista para copiar o descargar y enviarla. Así de simple. Elige tu plan — 🎉 <b>Gran Promoción: $10 el primer año</b>, anual regular $59.99 o mensual $9.99 — y la forma de pago que prefieres. <b>El Club cobra desde el día uno.</b></p>
           <div class="form-grid">
             <div class="campo">
               <label for="club-nombre">Tu nombre</label>
@@ -1342,7 +1347,8 @@
             <div class="campo">
               <label for="club-plan">Plan elegido</label>
               <select id="club-plan" name="plan">
-                <option value="anual" selected>Anual — $59.99 al año (ahorras 50% · cobro cada diciembre)</option>
+                <option value="promo10" selected>🎉 Gran Promoción — $10 el primer año (primer millón de personas)</option>
+                <option value="anual">Anual regular — $59.99 al año</option>
                 <option value="mensual">Mensual — $9.99 al mes</option>
               </select>
             </div>
@@ -1367,7 +1373,7 @@
               <button type="button" class="btn btn-oscuro" id="club-descargar">Descargar (.txt)</button>
             </div>
           </div>
-          <p class="club-nota"><b>Apertura Inaugural — el Club cobra desde el día uno:</b> la membresía se paga con los precios de lanzamiento — $59.99 al año o $9.99 al mes — y cubre solo la membresía: no incluye productos ni envíos, que se pagan aparte, cada uno en su momento. Para pagar la membresía del Club solo quedan las formas viables: <b>tarjeta de crédito o débito (Visa, Mastercard, Amex, Discover), Apple Pay / Google Pay, PayPal, Zelle o transferencia bancaria (ACH)</b>. <b>El pago con cripto — Bitcoin (BTC) y stablecoins USDC / USDT por procesador de pagos — llega MUY PRONTO: todavía no está activo.</b> <b>Las tarjetas de regalo (gift cards) no pagan la membresía:</b> sirven solo para comprar dentro de la tienda que las emite. El cobro en línea se activa cuando la cuenta bancaria y el procesador de pagos de la compañía estén listos; mientras tanto, la inscripción se hace con esta solicitud en texto y el pago — en la forma que elegiste arriba — se coordina al recibirla. Cuando el pago con cripto se active, te confirmaremos la red y la billetera oficial del procesador antes de cualquier envío.</p>
+          <p class="club-nota"><b>Apertura Inaugural — el Club cobra desde el día uno:</b> la membresía se paga con los precios de lanzamiento — 🎉 $10 el primer año en la Gran Promoción, $59.99 al año regular o $9.99 al mes — y cubre solo la membresía: no incluye productos ni envíos, que se pagan aparte, cada uno en su momento. Para pagar la membresía del Club solo quedan las formas viables: <b>tarjeta de crédito o débito (Visa, Mastercard, Amex, Discover), Apple Pay / Google Pay, PayPal, Zelle o transferencia bancaria (ACH)</b>. <b>El pago con cripto — Bitcoin (BTC) y stablecoins USDC / USDT por procesador de pagos — llega MUY PRONTO: todavía no está activo.</b> <b>Las tarjetas de regalo (gift cards) no pagan la membresía:</b> sirven solo para comprar dentro de la tienda que las emite. El cobro en línea se activa cuando la cuenta bancaria y el procesador de pagos de la compañía estén listos; mientras tanto, la inscripción se hace con esta solicitud en texto y el pago — en la forma que elegiste arriba — se coordina al recibirla. Cuando el pago con cripto se active, te confirmaremos la red y la billetera oficial del procesador antes de cualquier envío.</p>
         </form>
       </div>
     </section>
@@ -1385,7 +1391,7 @@
           <ul class="coin-list">
             <li class="destacado">Tarjeta de crédito / débito</li><li class="destacado">Apple Pay</li><li class="destacado">Google Pay</li><li class="destacado">Link</li><li class="destacado">Klarna</li><li class="destacado">Cash App Pay</li><li class="destacado">Amazon Pay</li><li class="destacado">Cuenta bancaria de EE. UU. (ACH)</li>
           </ul>
-          <p style="margin-bottom:0">Estos son los métodos <b>activos y funcionando hoy</b> en los <b>enlaces de pago de Stripe del Club Arenas Mall</b>: eliges tu plan — <b>anual $59.99 o mensual $9.99</b> —, tocas el botón de pago en la <a href="#club" style="color:var(--acento);font-weight:700">sección del Club</a> y pagas con cualquiera de ellos, directo y con confirmación al momento. Las demás tarjetas de este grupo activo son las formas de pago de tu compra en las tiendas y del envío. Lo único que <b>todavía no</b> está activo es el pago con cripto: va aparte, abajo, marcado <b>«Muy pronto»</b>.</p>
+          <p style="margin-bottom:0">Estos son los métodos <b>activos y funcionando hoy</b> en los <b>enlaces de pago de Stripe del Club Arenas Mall</b>: eliges tu plan — 🎉 <b>$10 el primer año</b>, anual regular $59.99 o mensual $9.99 —, tocas el botón de pago en la <a href="#club" style="color:var(--acento);font-weight:700">sección del Club</a> y pagas con cualquiera de ellos, directo y con confirmación al momento. Las demás tarjetas de este grupo activo son las formas de pago de tu compra en las tiendas y del envío. Lo único que <b>todavía no</b> está activo es el pago con cripto: va aparte, abajo, marcado <b>«Muy pronto»</b>.</p>
           <p style="margin-bottom:0;margin-top:.6rem"><b>También por Zelle ✅</b>: puedes pagar tu membresía enviando el Zelle al correo de la empresa <b>arenasmallusa@gmail.com</b> (Don Gio Group LLC). Tu membresía se activa a mano en cuanto se confirma el pago.</p>
           <p style="margin-bottom:0;margin-top:.6rem"><b>También por PayPal ✅</b>: puedes pagar tu membresía con tu cuenta de PayPal, enviando el pago al correo de la empresa <b>arenasmallusa@gmail.com</b> (Don Gio Group). Tu membresía se activa a mano en cuanto se confirma el pago.</p>
         </div>
@@ -1481,7 +1487,7 @@
         </ol>
 
         <div class="acceso-nota">
-          <p><b>Puedes ver todo.</b> Recorre el directorio completo y entra a las tiendas de EE. UU. a mirar precios con total libertad. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club</b> — $59.99 al año o $9.99 al mes.</p>
+          <p><b>Puedes ver todo.</b> Recorre el directorio completo y entra a las tiendas de EE. UU. a mirar precios con total libertad. <b>Para comprar con Arenas Mall necesitas tu membresía activa del Club</b> — 🎉 <b>$10 el primer año</b> en la Gran Promoción de Apertura, solo para el primer millón de personas.</p>
           <a class="btn btn-acento" href="#club">Hazte miembro del Club</a>
         </div>
 
@@ -2484,9 +2490,11 @@
             return;
           }
           aviso.style.display = 'none';
-          var planTxt = plan.value === 'anual'
-            ? 'ANUAL — $59.99 al año (precio de lanzamiento de la Apertura Inaugural; ahorro del 50% frente a $119.88 pagando mes a mes; cobro cada diciembre; si entro a mitad de año, pago la parte proporcional hasta diciembre)'
-            : 'MENSUAL — $9.99 al mes (precio de lanzamiento de la Apertura Inaugural)';
+          var planTxt = plan.value === 'promo10'
+            ? 'GRAN PROMOCIÓN — $10 el primer año (primer millón de personas; escalera año 2 $20, año 3 $30, año 4 $40, después $59.99 al año)'
+            : plan.value === 'anual'
+            ? 'ANUAL REGULAR — $59.99 al año (precio original)'
+            : 'MENSUAL — $9.99 al mes';
           var pagoTxt = pago ? pago.value : 'Tarjeta de crédito / débito';
           var lineas = [
             'SOLICITUD DE MEMBRESÍA — CLUB ARENAS MALL',
