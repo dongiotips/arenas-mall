@@ -1244,9 +1244,9 @@
 
 
         <div class="club-cortesia" style="border:2px solid #2fbf71;border-radius:18px;padding:1.2rem 1.3rem;margin:0 0 1.4rem;background:rgba(47,191,113,.10)">
-          <h3 style="margin:.1rem 0 .5rem">💚 ¿Eres familiar o amigo de la casa y tienes un <span style="color:#2fbf71">REGALO</span> de la gerencia?</h3>
-          <p style="margin:.2rem 0 .4rem">Si la gerencia de Arenas Mall te regaló tu membresía — familia y amigos de la casa — <b>tú NO pagas nada</b>: tu membresía de cortesía ya es tuya. Toca el botón verde, escribe tu nombre y tu correo, envíanos tu activación y quedas como <b>miembro activo del Club</b>.</p>
-          <p style="margin:.2rem 0 .9rem;opacity:.85"><i>Family or friend of the house with a gift from management? Your courtesy membership is already yours — no payment. Tap the green button, enter your name and email, send your activation, and you are an active Club member.</i></p>
+          <h3 style="margin:.1rem 0 .5rem">💚 ¿Eres FAMILIA de la casa y tienes un <span style="color:#2fbf71">REGALO</span> de la gerencia?</h3>
+          <p style="margin:.2rem 0 .4rem">Solo para la <b>familia</b>: si la gerencia de Arenas Mall te regaló tu membresía, <b>tú NO pagas nada, nunca</b>: tu membresía de cortesía es <b>ilimitada, para siempre</b>. Toca el botón verde, escribe tu nombre y tu correo, envíanos tu activación y quedas como <b>miembro activo del Club</b>.</p>
+          <p style="margin:.2rem 0 .9rem;opacity:.85"><i>Family of the house with a gift from management? Your courtesy membership is unlimited, forever — no payment, ever. Tap the green button, enter your name and email, send your activation, and you are an active Club member.</i></p>
           <button type="button" class="btn" id="cortesia-abrir" style="background:#2fbf71;color:#ffffff;font-size:1.15rem;padding:.9rem 1.6rem;border-radius:12px;border:none;cursor:pointer;font-weight:700">🟢 TOCA AQUÍ · Activar mi regalo</button>
           <div id="cortesia-panel" style="display:none;margin-top:1.1rem">
             <div class="form-grid">
@@ -1274,6 +1274,41 @@
                 <button type="button" class="btn btn-oscuro" id="cortesia-descargar">Descargar (.txt)</button>
               </div>
               <p style="margin-top:.7rem">Al enviarla, la gerencia confirma tu nombre en la lista de cortesía y te activa. <b>Desde ese momento ya eres miembro</b>: entras, compras tú mismo en las tiendas de EE. UU. y pones la dirección del courier en Miami que está en esta página.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="club-invitado" style="border:2px solid #38bdf8;border-radius:18px;padding:1.2rem 1.3rem;margin:0 0 1.4rem;background:rgba(56,189,248,.12)">
+          <h3 style="margin:.1rem 0 .5rem">💙 ¿La gerencia te invitó a conocer el Club por <span style="color:#7dd3fc">2 MESES</span>?</h3>
+          <p style="margin:.2rem 0 .4rem">Para <b>amigos, conocidos y clientes</b> de la casa, <b>solo con invitación de la gerencia</b>: si te invitaron, conoces el Club <b>gratis por 2 meses</b>, sin pagar membresía en ese tiempo. Toca el botón azul, escribe tu nombre y tu correo y envíanos tu solicitud: <b>la gerencia confirma tu invitación antes de activar</b>, y tus 2 meses corren desde esa confirmación.</p>
+          <p style="margin:.2rem 0 .9rem;opacity:.85"><i>Invited by management to try the Club for 2 months? Friends and clients with an invitation from management get 2 months free. Tap the blue button, send your request, and management confirms your invitation before activating — your 2 months start at confirmation.</i></p>
+          <button type="button" class="btn" id="invitado-abrir" style="background:#7dd3fc;color:#0c2d48;font-size:1.15rem;padding:.9rem 1.6rem;border-radius:12px;border:none;cursor:pointer;font-weight:700">🔵 TOCA AQUÍ · Solicitar mis 2 meses</button>
+          <div id="invitado-panel" style="display:none;margin-top:1.1rem">
+            <div class="form-grid">
+              <div class="campo">
+                <label for="invitado-nombre">Tu nombre completo</label>
+                <input type="text" id="invitado-nombre" name="invitado-nombre" autocomplete="name">
+              </div>
+              <div class="campo">
+                <label for="invitado-correo">Tu correo</label>
+                <input type="email" id="invitado-correo" name="invitado-correo" autocomplete="email">
+              </div>
+              <div class="campo">
+                <label for="invitado-quien">¿Quién de la gerencia te invitó?</label>
+                <input type="text" id="invitado-quien" name="invitado-quien">
+              </div>
+            </div>
+            <p class="club-aviso" id="invitado-aviso" style="display:none">Falta tu nombre y tu correo para armar tu solicitud.</p>
+            <button type="button" class="btn" id="invitado-armar" style="background:#7dd3fc;color:#0c2d48;border-radius:12px;border:none;cursor:pointer;font-weight:700;margin-top:.6rem">Armar mi solicitud</button>
+            <div id="invitado-salida" style="display:none;margin-top:1rem">
+              <label for="invitado-texto">Tu solicitud de 2 meses — envíala y listo</label>
+              <textarea id="invitado-texto" readonly></textarea>
+              <div class="salida-btns">
+                <a class="btn" id="invitado-enviar" href="mailto:arenasmallusa@gmail.com" style="background:#7dd3fc;color:#0c2d48;border-radius:12px;font-weight:700;text-decoration:none">Enviar por correo</a>
+                <button type="button" class="btn btn-oscuro" id="invitado-copiar">Copiar solicitud</button>
+                <button type="button" class="btn btn-oscuro" id="invitado-descargar">Descargar (.txt)</button>
+              </div>
+              <p style="margin-top:.7rem">Al enviarla, la gerencia confirma tu invitación y te activa. <b>Tus 2 meses gratis corren desde esa confirmación</b>: entras, compras tú mismo en las tiendas de EE. UU. y pones la dirección del courier en Miami que está en esta página.</p>
             </div>
           </div>
         </div>
@@ -2531,9 +2566,9 @@
             'Correo: ' + c,
             'Regalo de la gerencia' + (q ? ' — referido por: ' + q : ''),
             '',
-            'Soy familiar / amigo de la casa y tengo un regalo de membresía de la',
+            'Soy familia de la casa y tengo un regalo de membresía de la',
             'gerencia de Arenas Mall. Solicito activar mi membresía de cortesía',
-            '(sin pago) y quedar como miembro activo del Club.',
+            'ilimitada (sin pago, para siempre) y quedar como miembro activo del Club.',
             '',
             'Quedo atento(a) a mi confirmación de activación. ¡Gracias!'
           ];
@@ -2565,6 +2600,89 @@
           var a = document.createElement('a');
           a.href = url;
           a.download = 'activacion-cortesia-arenas-mall.txt';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 500);
+        });
+      })();
+    </script>
+
+    <script>
+      (function () {
+        var abrir = document.getElementById('invitado-abrir');
+        var panel = document.getElementById('invitado-panel');
+        if (!abrir || !panel) return;
+        var nombre = document.getElementById('invitado-nombre');
+        var correo = document.getElementById('invitado-correo');
+        var quien = document.getElementById('invitado-quien');
+        var aviso = document.getElementById('invitado-aviso');
+        var armar = document.getElementById('invitado-armar');
+        var salida = document.getElementById('invitado-salida');
+        var texto = document.getElementById('invitado-texto');
+        var enviar = document.getElementById('invitado-enviar');
+        var copiar = document.getElementById('invitado-copiar');
+        var descargar = document.getElementById('invitado-descargar');
+
+        abrir.addEventListener('click', function () {
+          panel.style.display = 'block';
+          abrir.style.display = 'none';
+          nombre.focus();
+        });
+
+        armar.addEventListener('click', function () {
+          var n = nombre.value.trim();
+          var c = correo.value.trim();
+          var q = quien.value.trim();
+          if (!n || !c) {
+            aviso.style.display = 'block';
+            salida.style.display = 'none';
+            (n ? correo : nombre).focus();
+            return;
+          }
+          aviso.style.display = 'none';
+          var lineas = [
+            'SOLICITUD DE 2 MESES POR INVITACIÓN — CLUB ARENAS MALL',
+            '=======================================================',
+            'Nombre: ' + n,
+            'Correo: ' + c,
+            'Invitación de la gerencia' + (q ? ' — me invitó: ' + q : ''),
+            '',
+            'Soy amigo(a) / conocido(a) / cliente de la casa y la gerencia de',
+            'Arenas Mall me invitó a conocer el Club gratis por 2 meses.',
+            'Solicito que confirmen mi invitación y activen mis 2 meses,',
+            'que corren desde la confirmación de la gerencia.',
+            '',
+            'Quedo atento(a) a mi confirmación de activación. ¡Gracias!'
+          ];
+          texto.value = lineas.join('\n');
+          enviar.href = 'mailto:arenasmallusa@gmail.com?subject=' +
+            encodeURIComponent('Solicitud 2 meses por invitación — ' + n) +
+            '&body=' + encodeURIComponent(texto.value);
+          salida.style.display = 'block';
+          texto.focus();
+          texto.select();
+        });
+
+        copiar.addEventListener('click', function () {
+          texto.focus();
+          texto.select();
+          var hecho = function () { copiar.textContent = '¡Copiada!'; setTimeout(function () { copiar.textContent = 'Copiar solicitud'; }, 2000); };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(texto.value).then(hecho, function () {
+              document.execCommand('copy'); hecho();
+            });
+          } else {
+            document.execCommand('copy'); hecho();
+          }
+        });
+
+        descargar.addEventListener('click', function () {
+          var blob = new Blob([texto.value], { type: 'text/plain;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'solicitud-2-meses-arenas-mall.txt';
           document.body.appendChild(a);
           a.click();
           document.body.removeChild(a);
