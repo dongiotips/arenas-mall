@@ -1277,6 +1277,9 @@
                 <input type="tel" id="cortesia-whatsapp" name="cortesia-whatsapp" autocomplete="tel" required>
               </div>
               <div class="campo">
+                <label style="display:flex;gap:.6rem;align-items:flex-start;cursor:pointer"><input type="checkbox" id="cortesia-sin-direccion" style="width:auto;margin-top:.25rem"> <span>No quiero dejar ninguna dirección grabada</span></label>
+              </div>
+              <div class="campo">
                 <label for="cortesia-quien">¿Quién te regaló la membresía? (opcional)</label>
                 <input type="text" id="cortesia-quien" name="cortesia-quien">
               </div>
@@ -1323,6 +1326,9 @@
               <div class="campo">
                 <label for="invitado-whatsapp">Teléfono WhatsApp *</label>
                 <input type="tel" id="invitado-whatsapp" name="invitado-whatsapp" autocomplete="tel" required>
+              </div>
+              <div class="campo">
+                <label style="display:flex;gap:.6rem;align-items:flex-start;cursor:pointer"><input type="checkbox" id="invitado-sin-direccion" style="width:auto;margin-top:.25rem"> <span>No quiero dejar ninguna dirección grabada</span></label>
               </div>
               <div class="campo">
                 <label for="invitado-quien">¿Quién de la gerencia te invitó?</label>
@@ -2584,6 +2590,7 @@
         var direccion = document.getElementById('cortesia-direccion');
         var ciudad = document.getElementById('cortesia-ciudad');
         var whatsapp = document.getElementById('cortesia-whatsapp');
+        var sinDireccion = document.getElementById('cortesia-sin-direccion');
         var aviso = document.getElementById('cortesia-aviso');
         var armar = document.getElementById('cortesia-armar');
         var salida = document.getElementById('cortesia-salida');
@@ -2605,10 +2612,10 @@
           var d = direccion.value.trim();
           var ci = ciudad.value.trim();
           var w = whatsapp.value.trim();
-          if (!n || !c || !d || !ci || !w) {
+          if (!n || !c || !w || (!sinDireccion.checked && (!d || !ci))) {
             aviso.style.display = 'block';
             salida.style.display = 'none';
-            (!n ? nombre : !c ? correo : !d ? direccion : !ci ? ciudad : whatsapp).focus();
+            (!n ? nombre : !c ? correo : !w ? whatsapp : !d ? direccion : ciudad).focus();
             return;
           }
           aviso.style.display = 'none';
@@ -2617,8 +2624,7 @@
             '=======================================================',
             'Nombre: ' + n,
             'Correo: ' + c,
-            'Dirección de entrega (Venezuela, otro país o EE. UU.): ' + d,
-            'Ciudad: ' + ci,
+            'Dirección de entrega: ' + (sinDireccion.checked ? 'NO QUIERO DEJAR NINGUNA DIRECCIÓN GRABADA (decisión del cliente)' : d + ' (' + ci + ')'),
             'Teléfono WhatsApp: ' + w,
             'Regalo de la gerencia' + (q ? ' — referido por: ' + q : ''),
             '',
@@ -2675,6 +2681,7 @@
         var direccion = document.getElementById('invitado-direccion');
         var ciudad = document.getElementById('invitado-ciudad');
         var whatsapp = document.getElementById('invitado-whatsapp');
+        var sinDireccion = document.getElementById('invitado-sin-direccion');
         var aviso = document.getElementById('invitado-aviso');
         var armar = document.getElementById('invitado-armar');
         var salida = document.getElementById('invitado-salida');
@@ -2696,10 +2703,10 @@
           var d = direccion.value.trim();
           var ci = ciudad.value.trim();
           var w = whatsapp.value.trim();
-          if (!n || !c || !d || !ci || !w) {
+          if (!n || !c || !w || (!sinDireccion.checked && (!d || !ci))) {
             aviso.style.display = 'block';
             salida.style.display = 'none';
-            (!n ? nombre : !c ? correo : !d ? direccion : !ci ? ciudad : whatsapp).focus();
+            (!n ? nombre : !c ? correo : !w ? whatsapp : !d ? direccion : ciudad).focus();
             return;
           }
           aviso.style.display = 'none';
@@ -2708,8 +2715,7 @@
             '=======================================================',
             'Nombre: ' + n,
             'Correo: ' + c,
-            'Dirección de entrega (Venezuela, otro país o EE. UU.): ' + d,
-            'Ciudad: ' + ci,
+            'Dirección de entrega: ' + (sinDireccion.checked ? 'NO QUIERO DEJAR NINGUNA DIRECCIÓN GRABADA (decisión del cliente)' : d + ' (' + ci + ')'),
             'Teléfono WhatsApp: ' + w,
             'Invitación de la gerencia' + (q ? ' — me invitó: ' + q : ''),
             '',
