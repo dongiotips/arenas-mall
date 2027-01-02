@@ -1265,11 +1265,11 @@
                 <input type="email" id="cortesia-correo" name="cortesia-correo" autocomplete="email">
               </div>
               <div class="campo">
-                <label for="cortesia-direccion">Dirección de entrega en Venezuela *</label>
+                <label for="cortesia-direccion">Dirección de entrega — Venezuela, otro país o EE. UU. *</label>
                 <input type="text" id="cortesia-direccion" name="cortesia-direccion" autocomplete="street-address" required>
               </div>
               <div class="campo">
-                <label for="cortesia-ciudad">Ciudad *</label>
+                <label for="cortesia-ciudad">Ciudad, estado y país *</label>
                 <input type="text" id="cortesia-ciudad" name="cortesia-ciudad" required>
               </div>
               <div class="campo">
@@ -1281,7 +1281,7 @@
                 <input type="text" id="cortesia-quien" name="cortesia-quien">
               </div>
             </div>
-            <p class="club-aviso" id="cortesia-aviso" style="display:none">Completa todos los campos obligatorios: nombre, correo, dirección de entrega en Venezuela, ciudad y teléfono WhatsApp.</p>
+            <p class="club-aviso" id="cortesia-aviso" style="display:none">Completa todos los campos obligatorios: nombre, correo, dirección de entrega (Venezuela, otro país o EE. UU.), ciudad y teléfono WhatsApp.</p>
             <button type="button" class="btn" id="cortesia-armar" style="background:#2fbf71;color:#ffffff;border-radius:12px;border:none;cursor:pointer;font-weight:700;margin-top:.6rem">Armar mi activación</button>
             <div id="cortesia-salida" style="display:none;margin-top:1rem">
               <label for="cortesia-texto">Tu activación de cortesía — envíala y listo</label>
@@ -1313,11 +1313,11 @@
                 <input type="email" id="invitado-correo" name="invitado-correo" autocomplete="email">
               </div>
               <div class="campo">
-                <label for="invitado-direccion">Dirección de entrega en Venezuela *</label>
+                <label for="invitado-direccion">Dirección de entrega — Venezuela, otro país o EE. UU. *</label>
                 <input type="text" id="invitado-direccion" name="invitado-direccion" autocomplete="street-address" required>
               </div>
               <div class="campo">
-                <label for="invitado-ciudad">Ciudad *</label>
+                <label for="invitado-ciudad">Ciudad, estado y país *</label>
                 <input type="text" id="invitado-ciudad" name="invitado-ciudad" required>
               </div>
               <div class="campo">
@@ -1329,7 +1329,7 @@
                 <input type="text" id="invitado-quien" name="invitado-quien">
               </div>
             </div>
-            <p class="club-aviso" id="invitado-aviso" style="display:none">Completa todos los campos obligatorios: nombre, correo, dirección de entrega en Venezuela, ciudad y teléfono WhatsApp.</p>
+            <p class="club-aviso" id="invitado-aviso" style="display:none">Completa todos los campos obligatorios: nombre, correo, dirección de entrega (Venezuela, otro país o EE. UU.), ciudad y teléfono WhatsApp.</p>
             <button type="button" class="btn" id="invitado-armar" style="background:#7dd3fc;color:#0c2d48;border-radius:12px;border:none;cursor:pointer;font-weight:700;margin-top:.6rem">Armar mi solicitud</button>
             <div id="invitado-salida" style="display:none;margin-top:1rem">
               <label for="invitado-texto">Tu solicitud de 2 meses — envíala y listo</label>
@@ -2617,7 +2617,7 @@
             '=======================================================',
             'Nombre: ' + n,
             'Correo: ' + c,
-            'Dirección de entrega en Venezuela: ' + d,
+            'Dirección de entrega (Venezuela, otro país o EE. UU.): ' + d,
             'Ciudad: ' + ci,
             'Teléfono WhatsApp: ' + w,
             'Regalo de la gerencia' + (q ? ' — referido por: ' + q : ''),
@@ -2708,7 +2708,7 @@
             '=======================================================',
             'Nombre: ' + n,
             'Correo: ' + c,
-            'Dirección de entrega en Venezuela: ' + d,
+            'Dirección de entrega (Venezuela, otro país o EE. UU.): ' + d,
             'Ciudad: ' + ci,
             'Teléfono WhatsApp: ' + w,
             'Invitación de la gerencia' + (q ? ' — me invitó: ' + q : ''),
